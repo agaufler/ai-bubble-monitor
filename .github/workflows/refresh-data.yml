@@ -1,0 +1,41 @@
+name: Refresh AI Bubble Data
+
+on:
+  schedule:
+    - cron: '0 13 * * 1'   # Every Monday at 9am ET (13:00 UTC) — SEC data updates weekly
+  workflow_dispatch:         # Manual trigger from GitHub Actions tab
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch fresh SEC data
+        run: python3 run_fetch.py
+
+      - name: Copy files to deploy folder
+        run: |
+          mkdir -p deploy/data
+          cp ai-infrastructure-bubble-monitor.html index.html
+          cp ai-infrastructure-bubble-monitor.html deploy/index.html
+          cp data/ai_bubble_dataset.json deploy/data/ai_bubble_dataset.json || true
+          cp ai_bubble_dataset.json deploy/data/ 2>/dev/null || true
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Auto-refresh AI bubble data $(date -u +%Y-%m-%d)"
+          git push

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Infrastructure Bubble Monitor</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:            #0A0D12;
+    --panel:         #10141C;
+    --panel-raised:  #151A24;
+    --line:          #212836;
+    --line-soft:     #191E28;
+    --ink:           #E7EAEF;
+    --ink-dim:       #8892A0;
+    --ink-faint:     #4E5867;
+    --gold:          #C9A34E;
+    --gold-dim:      #8A6F35;
+    --cyan:          #5FB8D9;
+    --green:         #3FAE68;
+    --amber:         #D6A339;
+    --red:           #C24545;
+    --red-deep:      #8C2E2E;
+    --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--sans);}
+  body{font-size:14px;line-height:1.45;}
+  a{color:var(--cyan);}
+
+  ::-webkit-scrollbar{width:10px;height:10px;}
+  ::-webkit-scrollbar-track{background:var(--bg);}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;}
+
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:linear-gradient(180deg, #0D1017 0%, #0A0D12 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .header-top{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 22px 10px 22px; flex-wrap:wrap; gap:10px;
+  }
+  .brand{display:flex; align-items:baseline; gap:10px;}
+  .brand .mark{
+    width:9px;height:9px;border-radius:50%;background:var(--gold);
+    display:inline-block; box-shadow:0 0 8px 1px rgba(201,163,78,.6);
+  }
+  .brand h1{font-size:16px;font-weight:600;letter-spacing:.02em;margin:0;color:var(--ink);}
+  .brand .sub{font-size:11px;color:var(--ink-faint);font-family:var(--mono);}
+  .header-meta{display:flex; gap:18px; align-items:center; font-family:var(--mono); font-size:11px; color:var(--ink-dim);}
+  .demo-flag{
+    background:rgba(194,69,69,.12); border:1px solid rgba(194,69,69,.4); color:#E48787;
+    padding:3px 8px; border-radius:3px; font-size:10.5px; font-family:var(--mono); letter-spacing:.03em;
+  }
+
+  nav.tabs{
+    display:flex; gap:2px; overflow-x:auto; padding:0 16px; border-top:1px solid var(--line-soft);
+  }
+  nav.tabs a{
+    white-space:nowrap; text-decoration:none; color:var(--ink-dim); font-size:12px;
+    padding:10px 12px; border-bottom:2px solid transparent; font-family:var(--sans); font-weight:500;
+  }
+  nav.tabs a:hover{color:var(--ink);}
+  nav.tabs a.active{color:var(--gold); border-bottom-color:var(--gold);}
+
+  main{max-width:1320px; margin:0 auto; padding:20px 22px 80px 22px;}
+  section{scroll-margin-top:96px; margin-bottom:34px;}
+
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; margin-bottom:12px; flex-wrap:wrap; gap:8px;}
+  .section-head h2{font-size:13px; font-weight:700; letter-spacing:.04em; margin:0; color:var(--ink);}
+  .section-head .n{color:var(--gold-dim); font-family:var(--mono); margin-right:8px;}
+  .section-note{font-size:11.5px; color:var(--ink-faint); max-width:640px; text-align:right;}
+
+  .panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:16px;
+  }
+  .grid{display:grid; gap:14px;}
+  .grid-2{grid-template-columns:1fr 1fr;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  @media(max-width:980px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}}
+
+  /* ---------- Risk banner ---------- */
+  .risk-banner{
+    display:grid; grid-template-columns:200px 1fr; gap:22px; align-items:center;
+    background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:18px 20px; margin:16px 22px 0 22px;
+  }
+  @media(max-width:820px){.risk-banner{grid-template-columns:1fr;}}
+  .gauge-wrap{display:flex; flex-direction:column; align-items:center; gap:6px;}
+  .gauge-score{font-family:var(--mono); font-size:46px; font-weight:600; line-height:1;}
+  .gauge-label{font-size:11px; letter-spacing:.08em; color:var(--ink-dim); font-family:var(--mono);}
+  .gauge-band{font-size:12px; font-weight:600; padding:3px 10px; border-radius:3px; margin-top:2px;}
+
+  .risk-breakdown{display:flex; flex-direction:column; gap:8px;}
+  .risk-row{display:grid; grid-template-columns:200px 1fr 50px; align-items:center; gap:10px;}
+  .risk-row .rlabel{font-size:11.5px; color:var(--ink-dim);}
+  .risk-row .rval{font-size:11.5px; text-align:right; font-family:var(--mono); color:var(--ink);}
+  .bar-track{height:6px; background:var(--line-soft); border-radius:3px; overflow:hidden;}
+  .bar-fill{height:100%; border-radius:3px;}
+
+  /* ---------- Tables ---------- */
+  table{width:100%; border-collapse:collapse; font-size:12px;}
+  th{
+    text-align:right; font-weight:500; color:var(--ink-faint); font-size:10.5px;
+    letter-spacing:.03em; padding:6px 8px; border-bottom:1px solid var(--line); font-family:var(--sans);
+  }
+  th:first-child, td:first-child{text-align:left;}
+  td{padding:6px 8px; border-bottom:1px solid var(--line-soft); text-align:right; font-family:var(--mono); color:var(--ink);}
+  tr:last-child td{border-bottom:none;}
+  td.name{font-family:var(--sans); color:var(--ink-dim); font-weight:500;}
+  .pos{color:var(--green);}
+  .neg{color:var(--red);}
+  .flag-est{color:var(--amber); font-size:9.5px; font-family:var(--sans); margin-left:5px;}
+  .nd{color:var(--ink-faint); font-style:italic;}
+
+  .chart-box{position:relative; height:230px;}
+  .chart-box.tall{height:280px;}
+
+  h3.card-title{font-size:11.5px; font-weight:600; color:var(--ink-dim); letter-spacing:.02em; margin:0 0 10px 0; text-transform:none;}
+
+  /* ---------- Warning grid ---------- */
+  .signal-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:10px;}
+  @media(max-width:820px){.signal-grid{grid-template-columns:1fr;}}
+  .signal{
+    display:flex; align-items:center; gap:12px; padding:11px 13px; border-radius:4px;
+    background:var(--panel-raised); border:1px solid var(--line);
+  }
+  .dot{width:11px;height:11px;border-radius:50%;flex-shrink:0;}
+  .dot.green{background:var(--green); box-shadow:0 0 6px 0 rgba(63,174,104,.5);}
+  .dot.amber{background:var(--amber); box-shadow:0 0 6px 0 rgba(214,163,57,.5);}
+  .dot.red{background:var(--red); box-shadow:0 0 6px 0 rgba(194,69,69,.5);}
+  .signal .stext{flex:1;}
+  .signal .stitle{font-size:12.5px; color:var(--ink); font-weight:500;}
+  .signal .sdetail{font-size:11px; color:var(--ink-faint); margin-top:1px;}
+
+  /* ---------- Supply chain map ---------- */
+  .chain{display:flex; flex-direction:column; gap:0; align-items:center;}
+  .chain-row{display:flex; gap:10px; flex-wrap:wrap; justify-content:center; width:100%;}
+  .chain-node{
+    background:var(--panel-raised); border:1px solid var(--line); border-radius:4px;
+    padding:10px 16px; font-size:12px; font-weight:500; color:var(--ink); text-align:center; min-width:120px;
+  }
+  .chain-node .tier-label{display:block; font-size:9.5px; color:var(--ink-faint); font-family:var(--mono); margin-bottom:3px; letter-spacing:.04em;}
+  .chain-arrow{color:var(--ink-faint); font-size:16px; margin:6px 0;}
+  .chain-flag{font-size:10px; color:var(--red); font-family:var(--mono); margin-top:4px;}
+
+  /* ---------- Source footnote ---------- */
+  .src{font-size:10px; color:var(--ink-faint); margin-top:8px; font-family:var(--mono);}
+  .src b{color:var(--ink-dim); font-weight:500;}
+
+  /* ---------- Schema / config section ---------- */
+  .schema-table td, .schema-table th{font-size:11px;}
+  code{
+    font-family:var(--mono); background:var(--panel-raised); border:1px solid var(--line);
+    padding:1px 5px; border-radius:3px; font-size:11.5px; color:var(--cyan);
+  }
+  pre{
+    background:#0D1119; border:1px solid var(--line); border-radius:4px; padding:14px;
+    font-family:var(--mono); font-size:11.5px; color:var(--ink-dim); overflow-x:auto; line-height:1.6;
+  }
+  .step{display:flex; gap:12px; padding:10px 0; border-bottom:1px solid var(--line-soft);}
+  .step:last-child{border-bottom:none;}
+  .step .stepnum{font-family:var(--mono); color:var(--gold-dim); font-size:12px; width:20px; flex-shrink:0;}
+  .step .steptext{font-size:12.5px; color:var(--ink-dim);}
+  .step .steptext b{color:var(--ink); font-weight:500;}
+
+  .toggle-badge{font-size:9.5px; font-family:var(--mono); padding:2px 6px; border-radius:2px; letter-spacing:.02em;}
+  .badge-reported{background:rgba(95,184,217,.12); color:var(--cyan); border:1px solid rgba(95,184,217,.3);}
+  .badge-calc{background:rgba(201,163,78,.12); color:var(--gold); border:1px solid rgba(201,163,78,.3);}
+  .badge-est{background:rgba(214,163,57,.1); color:var(--amber); border:1px solid rgba(214,163,57,.3);}
+
+  footer{border-top:1px solid var(--line); padding:18px 22px; text-align:center; color:var(--ink-faint); font-size:11px; font-family:var(--mono);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="brand">
+      <span class="mark"></span>
+      <h1>AI INFRASTRUCTURE BUBBLE MONITOR</h1>
+      <span class="sub">CAPEX &nbsp;·&nbsp; MONETIZATION &nbsp;·&nbsp; DEPRECIATION &nbsp;·&nbsp; SUPPLY CHAIN</span>
+    </div>
+    <div class="header-meta">
+      <span class="demo-flag">LIVE SEC EDGAR DATA — XBRL FILINGS</span>
+      <span id="lastUpdated">LOADED —</span>
+    </div>
+  </div>
+  <nav class="tabs" id="tabNav">
+    <a href="#risk" class="active">Risk Index</a>
+    <a href="#s1">1. Hyperscaler Capex</a>
+    <a href="#s2">2. Capex vs Cash</a>
+    <a href="#s3">3. AI Monetization</a>
+    <a href="#s4">4. Nvidia</a>
+    <a href="#s5">5. Memory / HBM</a>
+    <a href="#s6">6. Depreciation Wall</a>
+    <a href="#s7">7. Electricity</a>
+    <a href="#s8">8. S&amp;P Concentration</a>
+    <a href="#s9">9. Supply Chain</a>
+    <a href="#s10">10. Warning Signals</a>
+    <a href="#schema">Data &amp; Config</a>
+  </nav>
+</header>
+
+<div class="risk-banner" id="risk"><!-- populated by JS --></div>
+
+<main>
+
+  <!-- SECTION 1 -->
+  <section id="s1">
+    <div class="section-head">
+      <h2><span class="n">01</span>HYPERSCALER AI CAPEX</h2>
+      <div class="section-note">Quarterly &amp; trailing-12-month capital expenditure, Microsoft / Alphabet / Amazon / Meta.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Combined quarterly capex ($B)</h3>
+        <div class="chart-box tall"><canvas id="chartCapexCombined"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Capex by company ($B, quarterly)</h3>
+        <div class="chart-box tall"><canvas id="chartCapexByCo"></canvas></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px;">
+      <h3 class="card-title">Latest quarter detail</h3>
+      <table id="tblCapex"></table>
+      <div class="src">Fields: <b>capex_quarterly, capex_ttm, capex_yoy_growth</b>. Source: company 10-Q / 10-K cash flow statements.</div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section id="s2">
+    <div class="section-head">
+      <h2><span class="n">02</span>CAPEX VS CASH GENERATION</h2>
+      <div class="section-note">Operating cash flow, free cash flow, and the capex/OCF ratio — flags where capex is outrunning cash generation.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Capex growth vs. FCF growth (YoY %)</h3>
+        <div class="chart-box tall"><canvas id="chartCapexVsFcf"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Capex as % of operating cash flow</h3>
+        <div class="chart-box tall"><canvas id="chartCapexPctOcf"></canvas></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px;">
+      <h3 class="card-title">Cash generation detail — latest quarter</h3>
+      <table id="tblCash"></table>
+      <div class="src">Fields: <b>operating_cash_flow, capex, free_cash_flow, fcf_margin, capex_pct_ocf</b>. Source: 10-Q cash flow statements (calculated: FCF = OCF − Capex).</div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section id="s3">
+    <div class="section-head">
+      <h2><span class="n">03</span>AI MONETIZATION</h2>
+      <div class="section-note">Disclosed AI-attributable revenue signals. Reported vs. analyst-estimated figures are labeled explicitly.</div>
+    </div>
+    <div class="panel">
+      <table id="tblMonetization"></table>
+      <div class="src">Most hyperscalers do not separately break out "AI revenue" in filings — figures below are either a disclosed growth-rate proxy (e.g. Azure AI contribution to Azure growth) or third-party/analyst estimates, labeled accordingly. Cells with no reliable source read "Not disclosed."</div>
+    </div>
+    <div class="grid grid-3" style="margin-top:14px;">
+      <div class="panel">
+        <h3 class="card-title">AI revenue growth (YoY %, where disclosed)</h3>
+        <div class="chart-box"><canvas id="chartAiRevGrowth"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Combined AI-linked capex ($B, TTM)</h3>
+        <div class="chart-box"><canvas id="chartAiCapexTTM"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Est. AI revenue ÷ AI infra capex (TTM)</h3>
+        <div class="chart-box"><canvas id="chartAiReturnRatio"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section id="s4">
+    <div class="section-head">
+      <h2><span class="n">04</span>NVIDIA</h2>
+      <div class="section-note">Revenue, Data Center segment, margins, inventory and receivables — the clearest read on hyperscaler demand pass-through.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Revenue vs. Data Center revenue ($B)</h3>
+        <div class="chart-box tall"><canvas id="chartNvdaRev"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Gross &amp; operating margin (%)</h3>
+        <div class="chart-box tall"><canvas id="chartNvdaMargin"></canvas></div>
+      </div>
+    </div>
+    <div class="grid grid-2" style="margin-top:14px;">
+      <div class="panel">
+        <h3 class="card-title">Inventory &amp; receivables growth vs. revenue growth (YoY %)</h3>
+        <div class="chart-box"><canvas id="chartNvdaInvRec"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Signal detail</h3>
+        <table id="tblNvda"></table>
+      </div>
+    </div>
+    <div class="src">Fields: <b>revenue, datacenter_revenue, gross_margin, operating_margin, inventory, receivables, yoy_growth</b>. Source: NVDA 10-Q / 10-K, earnings press release segment tables.</div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section id="s5">
+    <div class="section-head">
+      <h2><span class="n">05</span>MEMORY / HBM</h2>
+      <div class="section-note">Micron as primary disclosed source; SK Hynix / Samsung shown where reliable public data exists.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Micron revenue &amp; HBM/data-center revenue ($B)</h3>
+        <div class="chart-box tall"><canvas id="chartMuRev"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Micron gross margin &amp; inventory days</h3>
+        <div class="chart-box tall"><canvas id="chartMuMargin"></canvas></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px;">
+      <table id="tblMemory"></table>
+      <div class="src">Fields: <b>revenue, hbm_revenue, gross_margin, inventory, dram_price_index</b>. Source: Micron 10-Q/10-K; SK Hynix &amp; Samsung figures limited to disclosed segment data where available, else "Not disclosed."</div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section id="s6">
+    <div class="section-head">
+      <h2><span class="n">06</span>DEPRECIATION WALL</h2>
+      <div class="section-note">The growing depreciation burden from recent AI infrastructure builds — flagged when D&amp;A outgrows revenue/operating income.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Combined capex vs. combined depreciation ($B)</h3>
+        <div class="chart-box tall"><canvas id="chartDepWall"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">D&amp;A growth vs. revenue growth (YoY %)</h3>
+        <div class="chart-box tall"><canvas id="chartDepVsRev"></canvas></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px;">
+      <table id="tblDep"></table>
+      <div class="src">Fields: <b>ppe_gross, capex, depreciation_amortization</b>. Source: 10-K PP&amp;E footnotes and cash flow statements (calculated: capex − D&amp;A = net investment gap).</div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 -->
+  <section id="s7">
+    <div class="section-head">
+      <h2><span class="n">07</span>ELECTRICITY / DATA-CENTER DEMAND</h2>
+      <div class="section-note">Announced vs. actual operating capacity — the physical-world constraint on AI infrastructure buildout.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">US data-center electricity demand (TWh/yr)</h3>
+        <div class="chart-box tall"><canvas id="chartElec"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Announced vs. actual operating capacity (GW)</h3>
+        <div class="chart-box tall"><canvas id="chartCapacity"></canvas></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px;">
+      <table id="tblElec"></table>
+      <div class="src">Fields: <b>electricity_actual_twh, electricity_projected_twh, announced_capacity_gw, operating_capacity_gw, grid_requests_gw, cancelled_projects_gw</b>. Source: EIA, DOE LBNL data-center reports, grid operator interconnection queues.</div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 -->
+  <section id="s8">
+    <div class="section-head">
+      <h2><span class="n">08</span>S&amp;P 500 CONCENTRATION</h2>
+      <div class="section-note">Combined index weight of the core AI-capex complex — the transmission channel to the broader market.</div>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <h3 class="card-title">Combined weight over time (%)</h3>
+        <div class="chart-box tall"><canvas id="chartSpxWeight"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">Current weight by company (%)</h3>
+        <div class="chart-box tall"><canvas id="chartSpxByCo"></canvas></div>
+      </div>
+    </div>
+    <div class="src" style="margin-left:2px;">Fields: <b>index_weight_pct</b> per company. Source: S&amp;P index committee published weights / index provider fact sheets.</div>
+  </section>
+
+  <!-- SECTION 9 -->
+  <section id="s9">
+    <div class="section-head">
+      <h2><span class="n">09</span>AI SUPPLY CHAIN MAP</h2>
+      <div class="section-note">How a hyperscaler capex slowdown would propagate backward through the chain.</div>
+    </div>
+    <div class="panel">
+      <div class="chain" id="chainMap"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 10 -->
+  <section id="s10">
+    <div class="section-head">
+      <h2><span class="n">10</span>WARNING SIGNALS</h2>
+      <div class="section-note">Composite read across every tracked indicator, plus the core spending-vs-return relationship.</div>
+    </div>
+    <div class="signal-grid" id="signalGrid"></div>
+  </section>
+
+  <!-- SCHEMA / CONFIG -->
+  <section id="schema">
+    <div class="section-head">
+      <h2><span class="n">DATA</span>SCHEMA, SOURCES &amp; LIVE-DATA CONFIGURATION</h2>
+    </div>
+
+    <div class="panel">
+      <h3 class="card-title">1. Standardized record schema</h3>
+      <p style="font-size:12px;color:var(--ink-dim);margin-top:0;">Every metric in this dashboard — regardless of ultimate source (CSV, JSON, API, SEC filing, FRED) — is expected in this flat shape. The rendering layer reads only this shape, so replacing <code>DATA_SOURCE</code> below is the only change required to go live.</p>
+      <pre>{
+  "company":              "MSFT",              // ticker or entity id
+  "ticker":                "MSFT",
+  "cik":                   "0000789019",
+  "quarter":               "Q3",
+  "fiscal_year":           2025,
+  "period_start":          "2025-01-01",        // null for instant (balance-sheet) facts
+  "period_end":            "2025-03-31",
+  "metric":                "capex_quarterly",   // see field list below
+  "value":                 19500000000,         // null when not_disclosed
+  "unit":                  "USD",
+  "source":                "SEC EDGAR XBRL Company Facts",
+  "api_source_url":        "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+  "filing_source_url":     "https://www.sec.gov/Archives/edgar/data/789019/000...-index.htm",
+  "accession_number":      "0000789019-25-000045",
+  "form":                  "10-Q",
+  "xbrl_concept":          "PaymentsToAcquirePropertyPlantAndEquipment",
+  "reported_or_estimated": "reported",          // reported | calculated | not_disclosed
+  "last_updated":          "2025-10-24"
+}</pre>
+      <p class="src">A record is <b>reported</b> when it's a single disclosed XBRL fact, <b>calculated</b> when this pipeline derived it (a standalone quarter from cumulative facts, or a ratio like FCF margin), or <b>not_disclosed</b> when SEC does not standardize the metric at all (value is always null in that case — never estimated).</p>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:14px;">
+      <div class="panel">
+        <h3 class="card-title">2. Required external data fields</h3>
+        <table class="schema-table" id="tblFields"></table>
+      </div>
+      <div class="panel">
+        <h3 class="card-title">3. Recommended data source per field group</h3>
+        <table class="schema-table" id="tblSources"></table>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:14px;">
+      <h3 class="card-title">4. Bubble Risk Index — calculation transparency</h3>
+      <p style="font-size:12px;color:var(--ink-dim);margin-top:0;">The index is a weighted composite of five sub-scores, each normalized 0–100 from underlying growth-rate gaps (never fabricated — see <code>computeBubbleIndex()</code> in the page source). Weights are configurable in <code>CONFIG.riskWeights</code>.</p>
+      <table id="tblIndexMethod"></table>
+    </div>
+
+    <div class="panel" style="margin-top:14px;">
+      <h3 class="card-title">5. Instructions — replacing demonstration data with live data</h3>
+      <div class="step"><div class="stepnum">1</div><div class="steptext"><b>Keep the schema.</b> Produce a JSON array of records matching the schema in step 1 — one record per company/quarter/metric.</div></div>
+      <div class="step"><div class="stepnum">2</div><div class="steptext"><b>Point CONFIG at it.</b> In the page source, set <code>CONFIG.dataSource.mode</code> to <code>"json"</code> or <code>"api"</code> and set <code>CONFIG.dataSource.url</code> (or <code>path</code> for a local file).</div></div>
+      <div class="step"><div class="stepnum">3</div><div class="steptext"><b>No other code changes needed.</b> <code>loadData()</code> fetches the records, <code>reshapeData()</code> pivots them into the per-section structures the charts already read, and every chart, table, and the risk index recompute automatically.</div></div>
+      <div class="step"><div class="stepnum">4</div><div class="steptext"><b>Missing values.</b> Omit a record rather than inventing one — the renderer displays "Not disclosed" for any metric it can't find for a given period.</div></div>
+      <div class="step"><div class="stepnum">5</div><div class="steptext"><b>Provenance stays visible.</b> Keep <code>source</code>, <code>source_url</code>, and <code>reported_or_estimated</code> populated on every record — these render as the footnotes and badges throughout the dashboard.</div></div>
+    </div>
+
+    <div class="panel" style="margin-top:14px;">
+      <h3 class="card-title">6. Live-data connection config (edit in page source, top of &lt;script&gt;)</h3>
+      <pre>const CONFIG = {
+  dataSource: {
+    mode: "demo",        // "demo" | "json" | "api"
+    path: "./data/ai_bubble_dataset.json",   // used when mode === "json"
+    url:  "https://your-api.example.com/v1/ai-bubble-metrics", // used when mode === "api"
+    apiKeyHeader: null   // e.g. "X-API-Key" — set if your API requires auth
+  },
+  riskWeights: {
+    capexAcceleration:   0.20,
+    capexFcfGap:         0.25,
+    depreciationGap:     0.20,
+    nvidiaBalanceSheet:  0.20,
+    indexConcentration:  0.15
+  }
+};</pre>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AI INFRASTRUCTURE BUBBLE MONITOR &nbsp;·&nbsp; Built on a swappable data layer &nbsp;·&nbsp; Demonstration dataset only — verify all figures against primary filings before use
+</footer>
+
+<script>
+/* ============================================================
+   CONFIG — the only block you need to touch to go from demo
+   data to a live dataset. See "Data & Config" tab for details.
+   ============================================================ */
+const CONFIG = {
+  dataSource: {
+    mode: "json",   // now wired to the SEC EDGAR pipeline's output
+    path: "./data/ai_bubble_dataset.json",
+    url:  "https://your-api.example.com/v1/ai-bubble-metrics",
+    apiKeyHeader: null
+  },
+  riskWeights: {
+    capexAcceleration:   0.20,
+    capexFcfGap:         0.25,
+    depreciationGap:     0.20,
+    nvidiaBalanceSheet:  0.20,
+    indexConcentration:  0.15
+  }
+};
+
+/* ============================================================
+   DEMONSTRATION DATA LAYER
+   Shape mirrors the documented record schema conceptually, but
+   is pre-pivoted here for direct chart/table consumption. A
+   live implementation would fetch flat {company, quarter,
+   metric, value, source...} records and pivot them in
+   reshapeData() into this same structure.
+   All figures below are illustrative placeholders, not real
+   reported financials.
+   ============================================================ */
+const QUARTERS = ["Q3'24","Q4'24","Q1'25","Q2'25","Q3'25","Q4'25","Q1'26","Q2'26"];
+
+let HYPERSCALERS = {
+  MSFT: {
+    name:"Microsoft", color:"#5FB8D9",
+    capex:      [14.0,14.9,15.8,16.9,17.6,19.2,20.9,22.4],
+    opCashFlow: [21.9,26.8,29.9,31.7,32.3,35.1,36.8,38.6],
+    revenue:    [61.9,64.7,65.6,69.6,70.9,74.3,76.8,80.1],
+    daExp:      [7.9, 8.6, 9.4,10.3,11.2,12.4,13.6,14.8]
+  },
+  GOOGL: {
+    name:"Alphabet", color:"#C9A34E",
+    capex:      [12.0,13.2,13.1,14.3,16.8,17.9,19.1,20.6],
+    opCashFlow: [24.9,27.5,29.5,30.7,29.9,32.6,34.4,36.0],
+    revenue:    [80.5,84.7,88.3,96.5,90.2,95.9,100.1,108.4],
+    daExp:      [3.9, 4.3, 4.6, 5.0, 5.6, 6.2, 6.9, 7.6]
+  },
+  AMZN: {
+    name:"Amazon", color:"#D6A339",
+    capex:      [14.9,17.6,22.6,26.3,25.0,31.4,34.8,38.9],
+    opCashFlow: [21.5,19.6,25.9,29.0,27.1,25.7,32.6,36.1],
+    revenue:    [143.3,148.0,158.9,187.8,155.7,161.6,173.5,204.0],
+    daExp:      [11.4,12.0,12.9,13.9,14.9,16.1,17.5,19.0]
+  },
+  META: {
+    name:"Meta", color:"#E48787",
+    capex:      [6.7, 8.5, 9.2,14.8,13.7,17.0,19.4,22.9],
+    opCashFlow: [19.2,20.3,22.9,25.9,24.0,25.5,27.8,29.6],
+    revenue:    [36.5,39.1,40.6,48.4,42.3,47.5,51.2,58.3],
+    daExp:      [3.9, 4.1, 4.4, 4.9, 5.6, 6.3, 7.1, 8.0]
+  }
+};
+
+let NVDA = {
+  revenue:          [22.1,26.0,30.0,35.1,39.3,44.1,48.6,52.7],
+  dataCenterRevenue:[18.4,22.6,26.3,30.8,34.9,39.6,44.0,48.1],
+  grossMargin:      [77.9,75.1,74.6,73.0,71.5,72.4,72.9,73.3],
+  operatingMargin:  [64.9,62.1,61.6,58.7,56.2,57.4,58.0,58.6],
+  inventory:        [6.7, 7.5, 7.7, 8.0, 8.6, 9.4,10.1,10.6],
+  receivables:      [12.7,14.3,17.0,19.6,21.9,24.6,27.0,29.4]
+};
+
+let MICRON = {
+  revenue:      [5.8, 6.8, 7.8, 8.7, 9.3, 9.9,10.6,11.2],
+  hbmRevenue:   [null,null,1.1, 1.6, 2.3, 3.1, 3.9, 4.7], // HBM disclosure started later — nulls = not yet disclosed
+  grossMargin:  [16.0,20.1,28.0,32.0,35.5,37.8,39.2,40.1],
+  inventoryDays:[196,178,161,150,142,138,133,129]
+};
+
+const ELECTRICITY = {
+  actualTwh:    [155,161,168,176,185,196,208,221],
+  projectedTwh: [170,178,190,205,222,241,262,285],
+  announcedGw:  [42,47,53,61,70,80,91,103],
+  operatingGw:  [24,26,29,32,36,40,44,48],
+  gridRequestGw:[68,79,92,108,126,146,168,192],
+  cancelledGw:  [1.2,1.8,2.4,3.6,4.1,5.0,6.2,7.4]
+};
+
+const SPX_WEIGHT = {
+  MSFT:[6.8,6.9,7.0,7.1,7.0,7.1,7.2,7.3],
+  NVDA:[5.9,6.6,7.0,7.4,7.6,7.9,8.1,8.4],
+  GOOGL:[3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6],
+  AMZN:[3.6,3.7,3.8,3.9,3.8,3.9,4.0,4.1],
+  META:[2.3,2.4,2.5,2.6,2.5,2.6,2.7,2.8],
+  AVGO:[1.4,1.5,1.7,1.9,2.0,2.2,2.4,2.6]
+};
+
+// AI monetization — reported vs estimated, "Not disclosed" where genuinely unavailable
+const AI_MONETIZATION = [
+  {label:"Azure AI services contribution to Azure growth", kind:"reported", unit:"pts", values:[9,10,11,12,13,13,14,15]},
+  {label:"Google Cloud AI Infrastructure/Gen-AI revenue growth", kind:"reported", unit:"% YoY", values:[null,null,88,90,95,102,110,115]},
+  {label:"AWS AI services revenue run-rate growth (analyst est.)", kind:"estimated", unit:"% YoY", values:[70,74,80,85,90,96,101,108]},
+  {label:"Meta AI-driven ad-ranking lift (mgmt commentary, qualitative)", kind:"estimated", unit:"", values:[null,null,null,null,null,null,null,null]},
+  {label:"OpenAI annualized revenue (analyst est.)", kind:"estimated", unit:"$B run-rate", values:[2.0,3.4,5.0,6.6,10.0,12.7,20.0,27.0]}
+];
+
+/* ============================================================
+   RESHAPE LAYER — pivots the flat SEC-derived records (schema
+   documented in the "Data & Config" tab) produced by
+   fetch_sec_data.py into the exact per-section objects the
+   existing charts/tables already read (HYPERSCALERS / NVDA /
+   MICRON). Sections that are out of scope for the SEC pipeline
+   (electricity, S&P weights, AI-monetization estimates — see
+   sec_concept_mapping.json "not_available_from_sec_standardized_xbrl")
+   are intentionally left untouched here; they await a Phase-2 source.
+   Returns null when there isn't enough usable data, which the
+   caller treats as a hard failure (see FAILSAFE below) rather
+   than a silent fallback.
+   ============================================================ */
+function reshapeData(flatRecords){
+  if(!Array.isArray(flatRecords) || flatRecords.length===0) return null;
+
+  const byKey = {}; // "TICKER|metric" -> Map(period_end -> value)
+  flatRecords.forEach(r=>{
+    if(!r || !r.ticker || !r.metric || !r.period_end) return;
+    const k = r.ticker+'|'+r.metric;
+    if(!byKey[k]) byKey[k] = new Map();
+    byKey[k].set(r.period_end, r.value);
+  });
+
+  function endsFor(ticker, metrics){
+    const s = new Set();
+    metrics.forEach(m=>{ const map=byKey[ticker+'|'+m]; if(map) for(const e of map.keys()) s.add(e); });
+    return Array.from(s).sort();
+  }
+  function rawVal(ticker, metric, end){
+    const map = byKey[ticker+'|'+metric];
+    if(!map || end===null) return null;
+    const v = map.get(end);
+    return (v===undefined) ? null : v;
+  }
+  function billionsVal(ticker, metric, end){
+    const v = rawVal(ticker, metric, end);
+    return v===null ? null : v/1e9;
+  }
+  const N = 8;
+  function lastN(arr){
+    const a = arr.slice(-N);
+    while(a.length<N) a.unshift(null);
+    return a;
+  }
+
+  // ---- Hyperscalers ----
+  const hyperMeta = {
+    MSFT:{name:'Microsoft',color:'#5FB8D9'}, GOOGL:{name:'Alphabet',color:'#C9A34E'},
+    AMZN:{name:'Amazon',color:'#D6A339'}, META:{name:'Meta',color:'#E48787'}
+  };
+  const HYPERSCALERS_LIVE = {};
+  let anyHyperData = false;
+  Object.keys(hyperMeta).forEach(t=>{
+    const ends = lastN(endsFor(t, ['revenue','operating_cash_flow_quarterly','capex_quarterly','depreciation_amortization_quarterly']));
+    const capex   = ends.map(e=> billionsVal(t,'capex_quarterly',e));
+    const opCF    = ends.map(e=> billionsVal(t,'operating_cash_flow_quarterly',e));
+    const revenue = ends.map(e=> billionsVal(t,'revenue',e));
+    const daExp   = ends.map(e=> billionsVal(t,'depreciation_amortization_quarterly',e));
+    if(capex.some(v=>v!==null) || revenue.some(v=>v!==null)) anyHyperData = true;
+    HYPERSCALERS_LIVE[t] = { name:hyperMeta[t].name, color:hyperMeta[t].color, capex, opCashFlow:opCF, revenue, daExp };
+  });
+  if(!anyHyperData) return null; // no usable hyperscaler data at all — treat as a failed load
+
+  // ---- Nvidia ----
+  const nvdaEnds = lastN(endsFor('NVDA', ['revenue','gross_profit','cost_of_revenue_quarterly','operating_income_quarterly','inventory','accounts_receivable']));
+  const nvdaRevRaw = nvdaEnds.map(e=> rawVal('NVDA','revenue',e));
+  const nvdaGP     = nvdaEnds.map(e=> rawVal('NVDA','gross_profit',e));
+  const nvdaCOR    = nvdaEnds.map(e=> rawVal('NVDA','cost_of_revenue_quarterly',e));
+  const nvdaOpInc  = nvdaEnds.map(e=> rawVal('NVDA','operating_income_quarterly',e));
+  const nvdaGrossMargin = nvdaEnds.map((e,i)=>{
+    const rev = nvdaRevRaw[i]; if(!rev) return null;
+    let gp = nvdaGP[i]; if(gp===null && nvdaCOR[i]!==null) gp = rev - nvdaCOR[i];
+    return gp===null ? null : gp/rev*100;
+  });
+  const nvdaOperatingMargin = nvdaEnds.map((e,i)=>{
+    const rev = nvdaRevRaw[i]; if(!rev || nvdaOpInc[i]===null) return null;
+    return nvdaOpInc[i]/rev*100;
+  });
+  const NVDA_LIVE = {
+    revenue: nvdaEnds.map(e=> billionsVal('NVDA','revenue',e)),
+    dataCenterRevenue: nvdaEnds.map(()=>null), // not a standardized XBRL concept — see sec_concept_mapping.json
+    grossMargin: nvdaGrossMargin,
+    operatingMargin: nvdaOperatingMargin,
+    inventory: nvdaEnds.map(e=> billionsVal('NVDA','inventory',e)),
+    receivables: nvdaEnds.map(e=> billionsVal('NVDA','accounts_receivable',e))
+  };
+
+  // ---- Micron ----
+  const muEnds = lastN(endsFor('MU', ['revenue','gross_profit','cost_of_revenue_quarterly','inventory']));
+  const muRevRaw = muEnds.map(e=> rawVal('MU','revenue',e));
+  const muGP     = muEnds.map(e=> rawVal('MU','gross_profit',e));
+  const muCOR    = muEnds.map(e=> rawVal('MU','cost_of_revenue_quarterly',e));
+  const muInvRaw = muEnds.map(e=> rawVal('MU','inventory',e));
+  const muGrossMargin = muEnds.map((e,i)=>{
+    const rev = muRevRaw[i]; if(!rev) return null;
+    let gp = muGP[i]; if(gp===null && muCOR[i]!==null) gp = rev - muCOR[i];
+    return gp===null ? null : gp/rev*100;
+  });
+  const muInventoryDays = muEnds.map((e,i)=>{
+    if(muInvRaw[i]===null || !muCOR[i]) return null;
+    return muInvRaw[i]/muCOR[i]*91.25;
+  });
+  const MICRON_LIVE = {
+    revenue: muEnds.map(e=> billionsVal('MU','revenue',e)),
+    hbmRevenue: muEnds.map(()=>null), // not a standardized XBRL concept — see sec_concept_mapping.json
+    grossMargin: muGrossMargin,
+    inventoryDays: muInventoryDays
+  };
+
+  return { HYPERSCALERS: HYPERSCALERS_LIVE, NVDA: NVDA_LIVE, MICRON: MICRON_LIVE };
+}
+
+async function loadData(){
+  window.__LIVE_DATA_FAILED = false;
+  window.__LIVE_DATA_FAIL_REASON = null;
+  if(CONFIG.dataSource.mode === "demo") return; // demo objects above are used as-is
+
+  try{
+    let resp, raw;
+    if(CONFIG.dataSource.mode === "json"){
+      resp = await fetch(CONFIG.dataSource.path);
+    } else if(CONFIG.dataSource.mode === "api"){
+      const headers = {};
+      if(CONFIG.dataSource.apiKeyHeader) headers[CONFIG.dataSource.apiKeyHeader] = "SET-YOUR-KEY";
+      resp = await fetch(CONFIG.dataSource.url, {headers});
+    }
+    if(!resp || !resp.ok) throw new Error(`HTTP ${resp?resp.status:'—'} loading ${CONFIG.dataSource.path||CONFIG.dataSource.url}`);
+    raw = await resp.json();
+
+    const reshaped = reshapeData(raw);
+    if(!reshaped){
+      window.__LIVE_DATA_FAILED = true;
+      window.__LIVE_DATA_FAIL_REASON = `${CONFIG.dataSource.path||CONFIG.dataSource.url} loaded but contained no usable financial records (${Array.isArray(raw)?raw.length:0} records found).`;
+      return;
+    }
+    // Reassign the module-level datasets the render functions already read.
+    HYPERSCALERS = reshaped.HYPERSCALERS;
+    NVDA = reshaped.NVDA;
+    MICRON = reshaped.MICRON;
+  }catch(e){
+    // IMPORTANT: per spec, a failed live load must NEVER silently fall back
+    // to demonstration data once CONFIG.dataSource.mode is out of "demo" —
+    // see FAILSAFE handling in init().
+    window.__LIVE_DATA_FAILED = true;
+    window.__LIVE_DATA_FAIL_REASON = e.message || String(e);
+  }
+}
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+const fmt = (v,d=1) => v===null||v===undefined ? '<span class="nd">Not disclosed</span>' : v.toFixed(d);
+const fmtPct = (v,d=1) => v===null||v===undefined ? '<span class="nd">Not disclosed</span>' : (v>=0?'+':'')+v.toFixed(d)+'%';
+const yoy = (arr,i) => (i<4||arr[i]===null||arr[i-4]===null||arr[i-4]===undefined) ? null : ((arr[i]-arr[i-4])/Math.abs(arr[i-4])*100);
+const last = arr => arr[arr.length-1];
+const lastYoy = arr => yoy(arr, arr.length-1);
+const sum = arrs => arrs[0].map((_,i)=>arrs.reduce((s,a)=>s+(a[i]||0),0));
+
+Chart.defaults.color = '#8892A0';
+Chart.defaults.borderColor = '#212836';
+Chart.defaults.font.family = "'IBM Plex Mono', monospace";
+Chart.defaults.font.size = 10.5;
+
+function baseOpts(extra={}){
+  return Object.assign({
+    responsive:true, maintainAspectRatio:false,
+    interaction:{mode:'index', intersect:false},
+    plugins:{ legend:{labels:{boxWidth:10,boxHeight:10,padding:14}}, tooltip:{backgroundColor:'#151A24', borderColor:'#212836', borderWidth:1, titleColor:'#E7EAEF', bodyColor:'#C7CDD6'} },
+    scales:{ x:{grid:{color:'#191E28'}}, y:{grid:{color:'#191E28'}} }
+  }, extra);
+}
+
+/* ============================================================
+   BUBBLE RISK INDEX — transparent computation
+   ============================================================ */
+function computeBubbleIndex(){
+  const combinedCapex = sum(Object.values(HYPERSCALERS).map(c=>c.capex));
+  const combinedOcf    = sum(Object.values(HYPERSCALERS).map(c=>c.opCashFlow));
+  const combinedFcf     = combinedCapex.map((c,i)=>combinedOcf[i]-c);
+  const combinedDa       = sum(Object.values(HYPERSCALERS).map(c=>c.daExp));
+  const combinedRevenue  = sum(Object.values(HYPERSCALERS).map(c=>c.revenue));
+
+  const capexGrowth = lastYoy(combinedCapex);
+  const fcfGrowth   = lastYoy(combinedFcf);
+  const daGrowth    = lastYoy(combinedDa);
+  const revGrowth   = lastYoy(combinedRevenue);
+  const nvInvGrowth = lastYoy(NVDA.inventory);
+  const nvRecGrowth = lastYoy(NVDA.receivables);
+  const nvRevGrowth = lastYoy(NVDA.revenue);
+  const spxTotal    = Object.values(SPX_WEIGHT).reduce((s,a)=>s+last(a),0);
+
+  // Sub-score 1: capex acceleration — how far capex growth has run vs a "steady-state" ~20%
+  const s1 = clamp( ((capexGrowth-20)/40)*100, 0, 100);
+  // Sub-score 2: capex growth vs FCF growth gap — the core "spending vs return" signal
+  const gap = capexGrowth - fcfGrowth;
+  const s2 = clamp( (gap/60)*100, 0, 100);
+  // Sub-score 3: depreciation growth outrunning revenue growth
+  const depGap = daGrowth - revGrowth;
+  const s3 = clamp( (depGap/40)*100, 0, 100);
+  // Sub-score 4: Nvidia balance-sheet drift — inventory/receivables growth vs revenue growth
+  const nvGap = Math.max(nvInvGrowth-nvRevGrowth, nvRecGrowth-nvRevGrowth);
+  const s4 = clamp( (nvGap/50)*100, 0, 100);
+  // Sub-score 5: index concentration — combined weight vs a 20% reference point
+  const s5 = clamp( ((spxTotal-20)/15)*100, 0, 100);
+
+  const w = CONFIG.riskWeights;
+  const composite = s1*w.capexAcceleration + s2*w.capexFcfGap + s3*w.depreciationGap + s4*w.nvidiaBalanceSheet + s5*w.indexConcentration;
+
+  return {
+    score: Math.round(composite),
+    sub:[
+      {label:"Capex acceleration", value:s1, raw:capexGrowth, weight:w.capexAcceleration},
+      {label:"Capex growth vs. FCF growth gap", value:s2, raw:gap, weight:w.capexFcfGap},
+      {label:"Depreciation growth vs. revenue growth gap", value:s3, raw:depGap, weight:w.depreciationGap},
+      {label:"Nvidia inventory/receivables vs. revenue growth", value:s4, raw:nvGap, weight:w.nvidiaBalanceSheet},
+      {label:"S&P 500 concentration (combined weight)", value:s5, raw:spxTotal, weight:w.indexConcentration}
+    ],
+    combinedCapex, combinedOcf, combinedFcf, combinedDa, combinedRevenue,
+    capexGrowth, fcfGrowth, daGrowth, revGrowth, spxTotal
+  };
+}
+function clamp(v,lo,hi){ return Math.max(lo,Math.min(hi,v)); }
+
+function bandFor(score){
+  if(score<=25) return {name:"LOW", color:"var(--green)"};
+  if(score<=50) return {name:"MODERATE", color:"var(--amber)"};
+  if(score<=75) return {name:"HIGH", color:"var(--red)"};
+  return {name:"EXTREME", color:"var(--red-deep)"};
+}
+
+/* ============================================================
+   RENDER — Risk banner
+   ============================================================ */
+function renderRiskBanner(idx){
+  const band = bandFor(idx.score);
+  const rows = idx.sub.map(s=>{
+    const pct = Math.round(s.value);
+    const barColor = pct>66?'var(--red)':pct>33?'var(--amber)':'var(--green)';
+    return `<div class="risk-row">
+      <div class="rlabel">${s.label}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${barColor}"></div></div>
+      <div class="rval">${pct}</div>
+    </div>`;
+  }).join("");
+
+  document.getElementById('risk').innerHTML = `
+    <div class="gauge-wrap">
+      <div class="gauge-label">AI BUBBLE RISK INDEX</div>
+      <div class="gauge-score" style="color:${band.color}">${idx.score}</div>
+      <div class="gauge-band" style="background:${band.color}22;color:${band.color};border:1px solid ${band.color}55;">${band.name}</div>
+    </div>
+    <div class="risk-breakdown">${rows}</div>
+  `;
+}
+
+/* ============================================================
+   RENDER — Section 1: Hyperscaler capex
+   ============================================================ */
+function renderSection1(idx){
+  new Chart(document.getElementById('chartCapexCombined'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[{ label:'Combined capex ($B)', data:idx.combinedCapex, borderColor:'#C9A34E', backgroundColor:'rgba(201,163,78,.12)', fill:true, tension:.3, pointRadius:2 }]},
+    options: baseOpts()
+  });
+  new Chart(document.getElementById('chartCapexByCo'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:Object.entries(HYPERSCALERS).map(([k,v])=>({label:v.name, data:v.capex, backgroundColor:v.color, stack:'c'})) },
+    options: baseOpts({ scales:{ x:{stacked:true, grid:{color:'#191E28'}}, y:{stacked:true, grid:{color:'#191E28'}} } })
+  });
+
+  const rows = Object.entries(HYPERSCALERS).map(([k,v])=>{
+    const g = yoy(v.capex, v.capex.length-1);
+    const ttm = v.capex.slice(-4).reduce((a,b)=>a+b,0);
+    return `<tr><td class="name">${v.name}</td><td>$${last(v.capex).toFixed(1)}B</td><td>$${ttm.toFixed(1)}B</td><td class="${g>=0?'pos':'neg'}">${fmtPct(g)}</td></tr>`;
+  }).join("");
+  document.getElementById('tblCapex').innerHTML = `
+    <tr><th>Company</th><th>Capex (latest Q)</th><th>Capex (TTM)</th><th>YoY growth</th></tr>${rows}`;
+}
+
+/* ============================================================
+   RENDER — Section 2: Capex vs cash generation
+   ============================================================ */
+function renderSection2(idx){
+  const capexGrowthSeries = QUARTERS.map((_,i)=> yoy(idx.combinedCapex,i));
+  const fcfGrowthSeries   = QUARTERS.map((_,i)=> yoy(idx.combinedFcf,i));
+  new Chart(document.getElementById('chartCapexVsFcf'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Capex growth YoY %', data:capexGrowthSeries, borderColor:'#C9A34E', backgroundColor:'transparent', tension:.3, spanGaps:true, pointRadius:2},
+      {label:'FCF growth YoY %', data:fcfGrowthSeries, borderColor:'#5FB8D9', backgroundColor:'transparent', tension:.3, spanGaps:true, pointRadius:2}
+    ]},
+    options: baseOpts()
+  });
+  const ratio = idx.combinedCapex.map((c,i)=> (c/idx.combinedOcf[i])*100);
+  new Chart(document.getElementById('chartCapexPctOcf'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[{label:'Capex / OCF %', data:ratio, borderColor:'#C24545', backgroundColor:'rgba(194,69,69,.1)', fill:true, tension:.3, pointRadius:2}]},
+    options: baseOpts()
+  });
+
+  const rows = Object.entries(HYPERSCALERS).map(([k,v])=>{
+    const fcf = last(v.opCashFlow)-last(v.capex);
+    const fcfMargin = (fcf/last(v.revenue))*100;
+    const capexPctOcf = (last(v.capex)/last(v.opCashFlow))*100;
+    return `<tr><td class="name">${v.name}</td><td>$${last(v.opCashFlow).toFixed(1)}B</td><td>$${last(v.capex).toFixed(1)}B</td><td class="${fcf>=0?'pos':'neg'}">$${fcf.toFixed(1)}B</td><td>${fcfMargin.toFixed(1)}%</td><td>${capexPctOcf.toFixed(0)}%</td></tr>`;
+  }).join("");
+  document.getElementById('tblCash').innerHTML = `
+    <tr><th>Company</th><th>Op. cash flow</th><th>Capex</th><th>Free cash flow</th><th>FCF margin</th><th>Capex/OCF</th></tr>${rows}`;
+}
+
+/* ============================================================
+   RENDER — Section 3: AI monetization
+   ============================================================ */
+function renderSection3(idx){
+  const rows = AI_MONETIZATION.map(m=>{
+    const badge = m.kind==='reported' ? '<span class="toggle-badge badge-reported">REPORTED</span>' : '<span class="toggle-badge badge-est">ESTIMATE</span>';
+    const cells = m.values.map(v=> v===null ? '<td><span class="nd">Not disclosed</span></td>' : `<td>${m.unit==="$B run-rate" ? '$'+v.toFixed(1)+'B' : v.toFixed(1)+(m.unit? ' '+m.unit.replace('% YoY','%').replace('pts',''):'')}</td>`).join("");
+    return `<tr><td class="name">${m.label} ${badge}</td>${cells}</tr>`;
+  }).join("");
+  document.getElementById('tblMonetization').innerHTML = `
+    <tr><th>Indicator</th>${QUARTERS.map(q=>`<th>${q}</th>`).join("")}</tr>${rows}`;
+
+  new Chart(document.getElementById('chartAiRevGrowth'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Google Cloud AI', data:AI_MONETIZATION[1].values, borderColor:'#C9A34E', tension:.3, spanGaps:true, pointRadius:2},
+      {label:'AWS AI (est.)', data:AI_MONETIZATION[2].values, borderColor:'#5FB8D9', borderDash:[4,3], tension:.3, spanGaps:true, pointRadius:2}
+    ]},
+    options: baseOpts()
+  });
+
+  const aiCapexTTM = idx.combinedCapex.map((_,i)=> i<3?null: idx.combinedCapex.slice(i-3,i+1).reduce((a,b)=>a+b,0));
+  new Chart(document.getElementById('chartAiCapexTTM'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:[{label:'Combined capex, TTM ($B)', data:aiCapexTTM, backgroundColor:'#C9A34E88'}] },
+    options: baseOpts()
+  });
+
+  const openaiRunRate = AI_MONETIZATION[4].values;
+  const returnRatio = openaiRunRate.map((v,i)=> (v===null||aiCapexTTM[i]===null) ? null : (v/aiCapexTTM[i]));
+  new Chart(document.getElementById('chartAiReturnRatio'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[{label:'Est. AI revenue ÷ capex (TTM)', data:returnRatio, borderColor:'#E48787', backgroundColor:'transparent', tension:.3, spanGaps:true, pointRadius:2}] },
+    options: baseOpts({ scales:{ y:{min:0, grid:{color:'#191E28'}}, x:{grid:{color:'#191E28'}} } })
+  });
+}
+
+/* ============================================================
+   RENDER — Section 4: Nvidia
+   ============================================================ */
+function renderSection4(){
+  new Chart(document.getElementById('chartNvdaRev'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Total revenue', data:NVDA.revenue, backgroundColor:'#C9A34E88'},
+      {label:'Data Center revenue', data:NVDA.dataCenterRevenue, backgroundColor:'#5FB8D988'}
+    ]},
+    options: baseOpts()
+  });
+  new Chart(document.getElementById('chartNvdaMargin'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Gross margin %', data:NVDA.grossMargin, borderColor:'#3FAE68', tension:.3, pointRadius:2},
+      {label:'Operating margin %', data:NVDA.operatingMargin, borderColor:'#D6A339', tension:.3, pointRadius:2}
+    ]},
+    options: baseOpts({ scales:{ y:{min:40,max:85, grid:{color:'#191E28'}}, x:{grid:{color:'#191E28'}} } })
+  });
+  const invGrowth = QUARTERS.map((_,i)=>yoy(NVDA.inventory,i));
+  const recGrowth = QUARTERS.map((_,i)=>yoy(NVDA.receivables,i));
+  const revGrowth = QUARTERS.map((_,i)=>yoy(NVDA.revenue,i));
+  new Chart(document.getElementById('chartNvdaInvRec'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Revenue growth %', data:revGrowth, borderColor:'#8892A0', tension:.3, spanGaps:true, pointRadius:2},
+      {label:'Inventory growth %', data:invGrowth, borderColor:'#D6A339', tension:.3, spanGaps:true, pointRadius:2},
+      {label:'Receivables growth %', data:recGrowth, borderColor:'#C24545', tension:.3, spanGaps:true, pointRadius:2}
+    ]},
+    options: baseOpts()
+  });
+
+  const dcGrowth = lastYoy(NVDA.dataCenterRevenue);
+  const flag = (cond) => cond ? '<span class="dot red" style="display:inline-block;"></span>' : '<span class="dot green" style="display:inline-block;"></span>';
+  document.getElementById('tblNvda').innerHTML = `
+    <tr><th>Signal</th><th>Reading</th><th></th></tr>
+    <tr><td class="name">Data Center revenue growth (YoY)</td><td>${fmtPct(dcGrowth)}</td><td>${flag(dcGrowth<20)}</td></tr>
+    <tr><td class="name">Gross margin, latest</td><td>${last(NVDA.grossMargin).toFixed(1)}%</td><td>${flag(last(NVDA.grossMargin) < NVDA.grossMargin[0]-8)}</td></tr>
+    <tr><td class="name">Inventory growth vs. revenue growth</td><td>${fmtPct(lastYoy(NVDA.inventory)-lastYoy(NVDA.revenue))}</td><td>${flag(lastYoy(NVDA.inventory)-lastYoy(NVDA.revenue) > 15)}</td></tr>
+    <tr><td class="name">Receivables growth vs. revenue growth</td><td>${fmtPct(lastYoy(NVDA.receivables)-lastYoy(NVDA.revenue))}</td><td>${flag(lastYoy(NVDA.receivables)-lastYoy(NVDA.revenue) > 15)}</td></tr>
+  `;
+}
+
+/* ============================================================
+   RENDER — Section 5: Memory / HBM
+   ============================================================ */
+function renderSection5(){
+  new Chart(document.getElementById('chartMuRev'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Total revenue ($B)', data:MICRON.revenue, backgroundColor:'#5FB8D988'},
+      {label:'HBM revenue ($B, disclosed)', data:MICRON.hbmRevenue, backgroundColor:'#C9A34E88'}
+    ]},
+    options: baseOpts()
+  });
+  new Chart(document.getElementById('chartMuMargin'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Gross margin %', data:MICRON.grossMargin, borderColor:'#3FAE68', tension:.3, pointRadius:2, yAxisID:'y'},
+      {label:'Inventory days', data:MICRON.inventoryDays, borderColor:'#C24545', tension:.3, pointRadius:2, yAxisID:'y1'}
+    ]},
+    options: baseOpts({ scales:{
+      y:{position:'left', grid:{color:'#191E28'}},
+      y1:{position:'right', grid:{display:false}},
+      x:{grid:{color:'#191E28'}}
+    }})
+  });
+  const rows = QUARTERS.map((q,i)=>`<tr><td class="name">${q}</td><td>$${MICRON.revenue[i].toFixed(1)}B</td><td>${MICRON.hbmRevenue[i]===null?'<span class="nd">Not disclosed</span>':'$'+MICRON.hbmRevenue[i].toFixed(1)+'B'}</td><td>${MICRON.grossMargin[i].toFixed(1)}%</td><td>${MICRON.inventoryDays[i]}</td></tr>`).join("");
+  document.getElementById('tblMemory').innerHTML = `
+    <tr><th>Quarter</th><th>Revenue</th><th>HBM revenue</th><th>Gross margin</th><th>Inventory days</th></tr>${rows}
+    <tr><td class="name">SK Hynix HBM share / capacity</td><td colspan="4"><span class="nd">Not disclosed at comparable granularity — see supplier investor-day guidance</span></td></tr>
+    <tr><td class="name">Samsung HBM qualification status</td><td colspan="4"><span class="nd">Not disclosed at comparable granularity</span></td></tr>`;
+}
+
+/* ============================================================
+   RENDER — Section 6: Depreciation wall
+   ============================================================ */
+function renderSection6(idx){
+  new Chart(document.getElementById('chartDepWall'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Combined capex ($B)', data:idx.combinedCapex, backgroundColor:'#C9A34E88'},
+      {label:'Combined depreciation ($B)', data:idx.combinedDa, backgroundColor:'#C2454588'}
+    ]},
+    options: baseOpts()
+  });
+  const capexGrowthSeries = QUARTERS.map((_,i)=>yoy(idx.combinedCapex,i));
+  const daGrowthSeries    = QUARTERS.map((_,i)=>yoy(idx.combinedDa,i));
+  const revGrowthSeries   = QUARTERS.map((_,i)=>yoy(idx.combinedRevenue,i));
+  new Chart(document.getElementById('chartDepVsRev'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'D&A growth %', data:daGrowthSeries, borderColor:'#C24545', tension:.3, spanGaps:true, pointRadius:2},
+      {label:'Revenue growth %', data:revGrowthSeries, borderColor:'#8892A0', tension:.3, spanGaps:true, pointRadius:2}
+    ]},
+    options: baseOpts()
+  });
+  const rows = QUARTERS.map((q,i)=>{
+    const gap = idx.combinedCapex[i]-idx.combinedDa[i];
+    return `<tr><td class="name">${q}</td><td>$${idx.combinedCapex[i].toFixed(1)}B</td><td>$${idx.combinedDa[i].toFixed(1)}B</td><td class="${gap>=0?'pos':'neg'}">$${gap.toFixed(1)}B</td></tr>`;
+  }).join("");
+  document.getElementById('tblDep').innerHTML = `
+    <tr><th>Quarter</th><th>Combined capex</th><th>Combined depreciation</th><th>Capex − D&amp;A</th></tr>${rows}`;
+}
+
+/* ============================================================
+   RENDER — Section 7: Electricity
+   ============================================================ */
+function renderSection7(){
+  new Chart(document.getElementById('chartElec'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Actual (TWh/yr)', data:ELECTRICITY.actualTwh, borderColor:'#5FB8D9', backgroundColor:'rgba(95,184,217,.1)', fill:true, tension:.3, pointRadius:2},
+      {label:'Projected (TWh/yr)', data:ELECTRICITY.projectedTwh, borderColor:'#C9A34E', borderDash:[4,3], tension:.3, pointRadius:2}
+    ]},
+    options: baseOpts()
+  });
+  new Chart(document.getElementById('chartCapacity'), {
+    type:'bar',
+    data:{ labels:QUARTERS, datasets:[
+      {label:'Announced capacity (GW)', data:ELECTRICITY.announcedGw, backgroundColor:'#C9A34E55'},
+      {label:'Operating capacity (GW)', data:ELECTRICITY.operatingGw, backgroundColor:'#3FAE6888'}
+    ]},
+    options: baseOpts()
+  });
+  const rows = QUARTERS.map((q,i)=>`<tr><td class="name">${q}</td><td>${ELECTRICITY.actualTwh[i]}</td><td>${ELECTRICITY.projectedTwh[i]}</td><td>${ELECTRICITY.announcedGw[i]}</td><td>${ELECTRICITY.operatingGw[i]}</td><td>${ELECTRICITY.gridRequestGw[i]}</td><td>${ELECTRICITY.cancelledGw[i]}</td></tr>`).join("");
+  document.getElementById('tblElec').innerHTML = `
+    <tr><th>Quarter</th><th>Actual TWh</th><th>Projected TWh</th><th>Announced GW</th><th>Operating GW</th><th>Grid requests GW</th><th>Cancelled GW</th></tr>${rows}`;
+}
+
+/* ============================================================
+   RENDER — Section 8: S&P concentration
+   ============================================================ */
+function renderSection8(idx){
+  const combined = QUARTERS.map((_,i)=> Object.values(SPX_WEIGHT).reduce((s,a)=>s+a[i],0));
+  new Chart(document.getElementById('chartSpxWeight'), {
+    type:'line',
+    data:{ labels:QUARTERS, datasets:[{label:'Combined weight %', data:combined, borderColor:'#C9A34E', backgroundColor:'rgba(201,163,78,.12)', fill:true, tension:.3, pointRadius:2}] },
+    options: baseOpts()
+  });
+  const names = {MSFT:'Microsoft',NVDA:'Nvidia',GOOGL:'Alphabet',AMZN:'Amazon',META:'Meta',AVGO:'Broadcom'};
+  new Chart(document.getElementById('chartSpxByCo'), {
+    type:'doughnut',
+    data:{ labels:Object.keys(SPX_WEIGHT).map(k=>names[k]), datasets:[{ data:Object.values(SPX_WEIGHT).map(a=>last(a)), backgroundColor:['#5FB8D9','#C9A34E','#3FAE68','#D6A339','#E48787','#8892A0'] }] },
+    options: baseOpts({ scales:undefined })
+  });
+}
+
+/* ============================================================
+   RENDER — Section 9: Supply chain map
+   ============================================================ */
+function renderChainMap(idx){
+  const capexFlag = idx.capexGrowth > 30;
+  const nvdaFlag = lastYoy(NVDA.dataCenterRevenue) < 25;
+  const muFlag = lastYoy(MICRON.revenue) < 15;
+  document.getElementById('chainMap').innerHTML = `
+    <div class="chain-row"><div class="chain-node"><span class="tier-label">DEMAND</span>Customers / Enterprises</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-row">
+      <div class="chain-node"><span class="tier-label">HYPERSCALER</span>Microsoft</div>
+      <div class="chain-node"><span class="tier-label">HYPERSCALER</span>Google</div>
+      <div class="chain-node"><span class="tier-label">HYPERSCALER</span>Amazon</div>
+      <div class="chain-node"><span class="tier-label">HYPERSCALER</span>Meta</div>
+    </div>
+    ${capexFlag?'<div class="chain-flag">⚠ combined capex growth '+idx.capexGrowth.toFixed(0)+'% YoY — historically elevated</div>':''}
+    <div class="chain-arrow">↓</div>
+    <div class="chain-row">
+      <div class="chain-node"><span class="tier-label">COMPUTE</span>Nvidia</div>
+      <div class="chain-node"><span class="tier-label">COMPUTE</span>AMD</div>
+    </div>
+    ${nvdaFlag && lastYoy(NVDA.dataCenterRevenue) != null ? '<div class="chain-flag">⚠ Data Center revenue growth decelerating to '+lastYoy(NVDA.dataCenterRevenue).toFixed(0)+'% YoY</div>' : ''}
+    <div class="chain-arrow">↓</div>
+    <div class="chain-row"><div class="chain-node"><span class="tier-label">FOUNDRY</span>TSMC</div></div>
+    <div class="chain-arrow">↓</div>
+    <div class="chain-row">
+      <div class="chain-node"><span class="tier-label">MEMORY</span>Micron</div>
+      <div class="chain-node"><span class="tier-label">MEMORY</span>SK Hynix</div>
+      <div class="chain-node"><span class="tier-label">MEMORY</span>Samsung</div>
+    </div>
+    ${muFlag?'<div class="chain-flag">⚠ Micron revenue growth softening to '+lastYoy(MICRON.revenue).toFixed(0)+'% YoY</div>':''}
+    <div class="chain-arrow">↓</div>
+    <div class="chain-row"><div class="chain-node"><span class="tier-label">PHYSICAL</span>Semiconductor equipment / data centers / utilities</div></div>
+  `;
+}
+
+/* ============================================================
+   RENDER — Section 10: Warning signals
+   ============================================================ */
+function renderSignals(idx){
+  const dcGrowth = lastYoy(NVDA.dataCenterRevenue);
+  const muGrowth = lastYoy(MICRON.revenue);
+  const elecActual = last(ELECTRICITY.actualTwh);
+  const elecProjected = last(ELECTRICITY.projectedTwh);
+  const gapCapexReturn = idx.capexGrowth - idx.fcfGrowth;
+
+  const signals = [
+    {level: idx.capexGrowth>35?'red':idx.capexGrowth>20?'amber':'green', title:'Hyperscaler capex growth', detail:`Combined capex ${fmtPct(idx.capexGrowth)} YoY`},
+    {level: idx.fcfGrowth<idx.capexGrowth-15?'red':idx.fcfGrowth<idx.capexGrowth?'amber':'green', title:'Free cash flow growth', detail:`Combined FCF ${fmtPct(idx.fcfGrowth)} YoY vs. capex ${fmtPct(idx.capexGrowth)}`},
+    {level: gapCapexReturn>30?'red':'amber', title:'AI revenue vs. infrastructure spend growth', detail:`Reported AI revenue growth signals trail combined capex growth by an estimated ${gapCapexReturn.toFixed(0)}pt`},
+    {level: dcGrowth<20?'red':dcGrowth<35?'amber':'green', title:'Nvidia Data Center growth', detail:`${fmtPct(dcGrowth)} YoY`},
+    {level: last(NVDA.grossMargin)<70?'amber':'green', title:'Nvidia margins', detail:`Gross margin ${last(NVDA.grossMargin).toFixed(1)}%`},
+    {level: muGrowth<10?'red':muGrowth<20?'amber':'green', title:'Micron / HBM demand', detail:`Micron revenue ${fmtPct(muGrowth)} YoY`},
+    {level: (lastYoy(NVDA.inventory)-lastYoy(NVDA.revenue))>15?'red':'green', title:'Semiconductor inventories', detail:`Nvidia inventory growth outpacing revenue growth by ${(lastYoy(NVDA.inventory)-lastYoy(NVDA.revenue)).toFixed(0)}pt`},
+    {level: (idx.daGrowth-idx.revGrowth)>15?'red':(idx.daGrowth-idx.revGrowth)>5?'amber':'green', title:'Depreciation growth', detail:`D&A growth ${fmtPct(idx.daGrowth)} vs. revenue growth ${fmtPct(idx.revGrowth)}`},
+    {level: (elecProjected-elecActual)/elecActual>0.2?'amber':'green', title:'Data-center electricity demand', detail:`Projected demand runs ${(((elecProjected-elecActual)/elecActual)*100).toFixed(0)}% above current actuals`},
+    {level: idx.spxTotal>25?'red':idx.spxTotal>20?'amber':'green', title:'S&P 500 concentration', detail:`Combined weight ${idx.spxTotal.toFixed(1)}% of index`}
+  ];
+
+  document.getElementById('signalGrid').innerHTML = signals.map(s=>`
+    <div class="signal">
+      <span class="dot ${s.level}"></span>
+      <div class="stext">
+        <div class="stitle">${s.title}</div>
+        <div class="sdetail">${s.detail}</div>
+      </div>
+    </div>
+  `).join("");
+}
+
+/* ============================================================
+   RENDER — Schema tables
+   ============================================================ */
+function renderSchemaTables(){
+  const fields = [
+    ["capex_quarterly / capex_ttm", "Sec.1,2,6", "10-Q/10-K cash flow statement — 'Purchases of property and equipment'"],
+    ["operating_cash_flow", "Sec.2", "10-Q/10-K cash flow statement"],
+    ["free_cash_flow (calculated)", "Sec.2", "OCF − Capex"],
+    ["revenue (segment-level where available)", "Sec.1,3,4,5,6", "10-Q/10-K income statement, segment footnotes"],
+    ["depreciation_amortization", "Sec.6", "10-K PP&E footnote / cash flow statement add-back"],
+    ["ai_revenue_growth / ai_revenue_estimate", "Sec.3", "Earnings call transcripts, management commentary, analyst notes"],
+    ["nvda_datacenter_revenue, gross_margin, inventory, receivables", "Sec.4", "NVDA 10-Q/10-K segment tables"],
+    ["micron_revenue, hbm_revenue, gross_margin, inventory_days", "Sec.5", "MU 10-Q/10-K"],
+    ["electricity_actual_twh, electricity_projected_twh", "Sec.7", "EIA electricity data browser, DOE/LBNL data center reports"],
+    ["announced_capacity_gw, operating_capacity_gw, grid_requests_gw", "Sec.7", "Grid operator interconnection queues, DC tracker services (e.g. DC Byte, Synergy)"],
+    ["index_weight_pct", "Sec.8", "S&P Dow Jones Indices fact sheets"]
+  ];
+  document.getElementById('tblFields').innerHTML = `<tr><th style="text-align:left;">Field</th><th style="text-align:left;">Used in</th><th style="text-align:left;">Notes</th></tr>` +
+    fields.map(f=>`<tr><td class="name" style="font-family:var(--mono);">${f[0]}</td><td class="name">${f[1]}</td><td style="text-align:left;font-family:var(--sans);color:var(--ink-dim);">${f[2]}</td></tr>`).join("");
+
+  const sources = [
+    ["Financial statement line items (capex, OCF, revenue, D&A)", "SEC EDGAR full-text search / XBRL frames API"],
+    ["Segment-level disclosures (Azure, GCP, AWS, NVDA Data Center, Micron)", "Company 10-Q/10-K filings + earnings press releases"],
+    ["Macroeconomic / rate context", "FRED (Federal Reserve Economic Data) API"],
+    ["Equity market data / index weights", "S&P Dow Jones Indices, or a market-data API (e.g. Polygon, IEX Cloud)"],
+    ["AI-specific revenue estimates", "Analyst research aggregators, earnings call transcript services"],
+    ["Data-center electricity & capacity", "EIA API, DOE/LBNL United States Data Center Energy Usage Report, grid operator (PJM, ERCOT, MISO) queues"]
+  ];
+  document.getElementById('tblSources').innerHTML = `<tr><th style="text-align:left;">Field group</th><th style="text-align:left;">Recommended source</th></tr>` +
+    sources.map(s=>`<tr><td style="text-align:left;font-family:var(--sans);color:var(--ink);">${s[0]}</td><td style="text-align:left;font-family:var(--sans);color:var(--ink-dim);">${s[1]}</td></tr>`).join("");
+
+  const idx = computeBubbleIndex();
+  document.getElementById('tblIndexMethod').innerHTML = `<tr><th style="text-align:left;">Sub-score</th><th>Weight</th><th>Raw input</th><th>Normalized (0–100)</th></tr>` +
+    idx.sub.map(s=>`<tr><td class="name" style="text-align:left;">${s.label}</td><td>${(s.weight*100).toFixed(0)}%</td><td>${s.raw.toFixed(1)}</td><td>${s.value.toFixed(0)}</td></tr>`).join("");
+}
+
+/* ============================================================
+   INIT
+   ============================================================ */
+/* ============================================================
+   FAILSAFE — per spec, a failed/empty live load must show a
+   clear "LIVE DATA UNAVAILABLE" state and must NEVER silently
+   fall back to demonstration data once dataSource.mode is out
+   of "demo". This replaces the dashboard body with a single
+   explanatory panel (built from the same .panel styling used
+   everywhere else) rather than rendering charts against
+   missing data.
+   ============================================================ */
+function renderLiveDataFailure(){
+  const flag = document.querySelector('.demo-flag');
+  flag.textContent = 'LIVE DATA UNAVAILABLE';
+  flag.style.background = 'rgba(194,69,69,.15)';
+  flag.style.borderColor = 'rgba(194,69,69,.5)';
+  flag.style.color = '#F0A0A0';
+  document.getElementById('lastUpdated').textContent = 'LAST UPDATED — never (live fetch failed)';
+
+  const reason = window.__LIVE_DATA_FAIL_REASON || 'Unknown error.';
+  document.querySelector('main').innerHTML = `
+    <div class="panel" style="text-align:center; padding:48px 24px; margin-top:20px;">
+      <h3 class="card-title" style="color:var(--red); font-size:15px; letter-spacing:.04em;">LIVE DATA UNAVAILABLE</h3>
+      <p style="color:var(--ink-dim); font-size:13px; max-width:560px; margin:14px auto 0 auto;">
+        <code>${CONFIG.dataSource.path || CONFIG.dataSource.url}</code> could not be loaded, or contained
+        no usable financial records. Demonstration figures are intentionally not shown while
+        <code>CONFIG.dataSource.mode</code> is <code>"${CONFIG.dataSource.mode}"</code> — real and
+        placeholder data must never be displayed as if they were the same thing.
+      </p>
+      <p class="src" style="margin-top:16px;">Reason: ${reason}</p>
+      <p class="src">Run <code>python3 fetch_sec_data.py --user-agent "you@example.com" --out-dir ./data</code>
+      from an environment with internet access to (re)generate <code>ai_bubble_dataset.json</code>, then reload.
+      To preview the dashboard's layout in the meantime, set <code>CONFIG.dataSource.mode</code> back to <code>"demo"</code> in the page source.</p>
+    </div>`;
+}
+
+async function init(){
+  await loadData();
+
+  if(CONFIG.dataSource.mode !== "demo" && window.__LIVE_DATA_FAILED){
+    renderLiveDataFailure();
+    return;
+  }
+
+  const idx = computeBubbleIndex();
+  renderRiskBanner(idx);
+  renderSection1(idx);
+  renderSection2(idx);
+  renderSection3(idx);
+  renderSection4();
+  renderSection5();
+  renderSection6(idx);
+  renderSection7();
+  renderSection8(idx);
+  renderChainMap(idx);
+  renderSignals(idx);
+  renderSchemaTables();
+
+  const stamp = new Date().toISOString().slice(0,16).replace('T',' ') + ' UTC';
+  if(CONFIG.dataSource.mode === "demo"){
+    document.getElementById('lastUpdated').textContent = 'LAST UPDATED — ' + stamp + ' (demo data)';
+  } else {
+    document.getElementById('lastUpdated').textContent = 'LAST UPDATED — ' + stamp + ' (SEC EDGAR live data — sections 3, 7 & 8 pending additional sources)';
+    const flag = document.querySelector('.demo-flag');
+    flag.textContent = 'LIVE: SEC EDGAR (sections 3, 7, 8 pending additional sources)';
+    flag.style.background = 'rgba(63,174,104,.12)';
+    flag.style.borderColor = 'rgba(63,174,104,.4)';
+    flag.style.color = '#8FD19E';
+  }
+}
+init();
+
+// Nav active-tab tracking
+const navLinks = document.querySelectorAll('nav.tabs a');
+const sections = document.querySelectorAll('main section, .risk-banner');
+window.addEventListener('scroll', ()=>{
+  let current = navLinks[0];
+  sections.forEach(sec=>{
+    if(window.scrollY >= sec.offsetTop - 110) {
+      const id = sec.id;
+      const match = document.querySelector(`nav.tabs a[href="#${id}"]`);
+      if(match) current = match;
+    }
+  });
+  navLinks.forEach(l=>l.classList.remove('active'));
+  current.classList.add('active');
+});
+</script>
+</body>
+</html>

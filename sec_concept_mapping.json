@@ -1,0 +1,149 @@
+{
+  "_comment": "Default XBRL concept candidates per metric, tried in priority order. First concept present in a company's us-gaap facts wins, unless a company_overrides entry replaces the whole candidate list for that company.",
+
+  "metrics": {
+    "revenue": {
+      "description": "Total revenue / net sales. Modern filers use the ASC 606 tag; older or non-standard filers fall back to legacy tags.",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "RevenueFromContractWithCustomerIncludingAssessedTax",
+        "Revenues",
+        "SalesRevenueNet",
+        "SalesRevenueGoodsNet"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": false,
+      "unit": "USD"
+    },
+    "operating_cash_flow": {
+      "description": "Net cash provided by (used in) operating activities.",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "NetCashProvidedByUsedInOperatingActivities",
+        "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "capex": {
+      "description": "Capital expenditures — purchases of property, plant and equipment.",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "PaymentsToAcquirePropertyPlantAndEquipment",
+        "PaymentsForAdditionsToPropertyPlantAndEquipment",
+        "PaymentsToAcquireProductiveAssets"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "depreciation_amortization": {
+      "description": "Depreciation and amortization expense (income-statement / cash-flow add-back).",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "DepreciationDepletionAndAmortization",
+        "DepreciationAmortizationAndAccretionNet",
+        "DepreciationAndAmortization",
+        "Depreciation",
+        "DepreciationDepletionAndAmortizationPropertyPlantAndEquipment"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "ppe_net": {
+      "description": "Property, plant and equipment, net of accumulated depreciation (balance-sheet, point-in-time).",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "PropertyPlantAndEquipmentNet"
+      ],
+      "period_type": "instant",
+      "cumulative_in_10q": false,
+      "unit": "USD"
+    },
+    "gross_profit": {
+      "description": "Gross profit, when separately disclosed.",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "GrossProfit"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "cost_of_revenue": {
+      "description": "Cost of revenue / cost of goods and services sold — used to derive gross margin when GrossProfit is not separately tagged, and to approximate inventory days.",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "CostOfRevenue",
+        "CostOfGoodsAndServicesSold",
+        "CostOfGoodsSold"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "operating_income": {
+      "description": "Operating income (loss).",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "OperatingIncomeLoss"
+      ],
+      "period_type": "duration",
+      "cumulative_in_10q": true,
+      "unit": "USD"
+    },
+    "inventory": {
+      "description": "Net inventory (balance-sheet, point-in-time).",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "InventoryNet"
+      ],
+      "period_type": "instant",
+      "cumulative_in_10q": false,
+      "unit": "USD"
+    },
+    "accounts_receivable": {
+      "description": "Net accounts receivable, current (balance-sheet, point-in-time).",
+      "taxonomy": "us-gaap",
+      "concepts": [
+        "AccountsReceivableNetCurrent",
+        "AccountsReceivableNet",
+        "ReceivablesNetCurrent"
+      ],
+      "period_type": "instant",
+      "cumulative_in_10q": false,
+      "unit": "USD"
+    }
+  },
+
+  "company_metrics": {
+    "MSFT":  ["revenue", "operating_cash_flow", "capex", "depreciation_amortization", "ppe_net"],
+    "GOOGL": ["revenue", "operating_cash_flow", "capex", "depreciation_amortization", "ppe_net"],
+    "AMZN":  ["revenue", "operating_cash_flow", "capex", "depreciation_amortization", "ppe_net"],
+    "META":  ["revenue", "operating_cash_flow", "capex", "depreciation_amortization", "ppe_net"],
+    "NVDA":  ["revenue", "gross_profit", "cost_of_revenue", "operating_income", "inventory", "accounts_receivable"],
+    "MU":    ["revenue", "gross_profit", "cost_of_revenue", "inventory", "operating_cash_flow", "capex", "depreciation_amortization"]
+  },
+
+  "company_overrides": {
+    "_comment": "Per-company concept overrides go here. Empty for Phase 1 — every Phase-1 company resolved against the default candidate lists above. Add entries like: \"AAPL\": { \"revenue\": [\"SalesRevenueNet\"] } to force a specific concept for a specific company.",
+    "MSFT": {},
+    "GOOGL": {},
+    "AMZN": {},
+    "META": {},
+    "NVDA": {},
+    "MU": {}
+  },
+
+  "not_available_from_sec_standardized_xbrl": {
+    "_comment": "Metrics the dashboard tracks that are NOT reliably retrievable as standardized us-gaap XBRL facts. Never estimated or inferred — always emitted as null with reported_or_estimated: not_disclosed, pending a Phase-2 source.",
+    "nvda_datacenter_revenue": "Segment revenue is disclosed in earnings releases/10-K segment footnotes but not under a single standardized us-gaap tag comparable across periods. Requires a Phase-2 earnings-release parser.",
+    "mu_hbm_revenue": "HBM revenue is a management-disclosed sub-metric (earnings call / investor materials), not an XBRL-tagged concept. Requires a Phase-2 earnings-release source.",
+    "electricity_demand": "Not an SEC filer metric. Phase-2 source: EIA API / DOE-LBNL data center energy reports.",
+    "sp500_index_weight": "Not an SEC filer metric. Phase-2 source: S&P Dow Jones Indices fact sheets or a market-data API.",
+    "ai_revenue_disclosures": "Not standardized XBRL. Phase-2 source: earnings call transcripts / analyst estimates, each explicitly labeled reported vs. estimated."
+  }
+}

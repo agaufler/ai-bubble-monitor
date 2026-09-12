@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.sec_cache/
+*.DS_Store
+test_*.py
+data_quality_report.json
