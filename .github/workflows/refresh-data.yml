@@ -24,12 +24,18 @@ jobs:
       - name: Fetch fresh SEC data
         run: python3 run_fetch.py
 
+      - name: Fetch fresh FRED macro data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 fetch_fred_data.py
+
       - name: Copy files to deploy folder
         run: |
           mkdir -p deploy/data
           cp ai-infrastructure-bubble-monitor.html index.html
           cp ai-infrastructure-bubble-monitor.html deploy/index.html
           cp data/ai_bubble_dataset.json deploy/data/ai_bubble_dataset.json || true
+          cp data/fred_macro.json deploy/data/fred_macro.json || true
           cp ai_bubble_dataset.json deploy/data/ 2>/dev/null || true
 
       - name: Commit and push
