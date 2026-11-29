@@ -3,28 +3,6 @@
     "company": "Microsoft",
     "ticker": "MSFT",
     "cik": "0000789019",
-    "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "revenue",
-    "value": 65585000000,
-    "unit": "USD",
-    "source": "SEC EDGAR XBRL Company Facts",
-    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
-    "form": "10-Q",
-    "filed_date": "2025-10-29",
-    "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
-  },
-  {
-    "company": "Microsoft",
-    "ticker": "MSFT",
-    "cik": "0000789019",
     "quarter": "Q2",
     "fiscal_year": 2026,
     "period_start": "2024-10-01",
@@ -40,7 +18,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -62,7 +40,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -84,7 +62,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-06-30 cumulative (281724000000) minus 2025-03-31 cumulative (205283000000)"
   },
@@ -93,7 +71,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "revenue",
@@ -102,12 +80,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -129,7 +107,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -151,7 +129,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -173,7 +151,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2026-06-30 cumulative (331839000000) minus 2026-03-31 cumulative (241832000000)"
   },
@@ -182,22 +160,22 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "operating_cash_flow_quarterly",
-    "value": 34180000000,
+    "fiscal_year": 2027,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "revenue",
+    "value": 92279000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
     "company": "Microsoft",
@@ -218,7 +196,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -240,7 +218,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -262,7 +240,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (136162000000) minus 2025-03-31 cumulative (93515000000)"
   },
@@ -271,7 +249,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "operating_cash_flow_quarterly",
@@ -280,12 +258,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -307,7 +285,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -329,7 +307,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -351,7 +329,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (182935000000) minus 2026-03-31 cumulative (127494000000)"
   },
@@ -360,22 +338,22 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "capex_quarterly",
-    "value": 14923000000,
+    "fiscal_year": 2027,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "operating_cash_flow_quarterly",
+    "value": 58000000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
     "company": "Microsoft",
@@ -396,7 +374,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -418,7 +396,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -440,7 +418,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (64551000000) minus 2025-03-31 cumulative (47472000000)"
   },
@@ -449,7 +427,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "capex_quarterly",
@@ -458,12 +436,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -485,7 +463,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -507,7 +485,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -529,7 +507,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (115948000000) minus 2026-03-31 cumulative (80146000000)"
   },
@@ -538,22 +516,22 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "depreciation_amortization_quarterly",
-    "value": 4700000000,
+    "fiscal_year": 2027,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "capex_quarterly",
+    "value": 39367000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "Depreciation"
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
     "company": "Microsoft",
@@ -574,7 +552,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -596,7 +574,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -618,7 +596,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-06-30 cumulative (22000000000) minus 2025-03-31 cumulative (15700000000)"
   },
@@ -627,7 +605,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "depreciation_amortization_quarterly",
@@ -636,12 +614,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
-    "accession_number": "0001193125-25-256321",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2025-10-29",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -663,7 +641,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -685,7 +663,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -707,7 +685,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2026-06-30 cumulative (34300000000) minus 2026-03-31 cumulative (24000000000)"
   },
@@ -716,22 +694,22 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "ppe_net",
-    "value": 152863000000,
+    "fiscal_year": 2027,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "depreciation_amortization_quarterly",
+    "value": 11100000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024118967/0000950170-24-118967-index.htm",
-    "accession_number": "0000950170-24-118967",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
     "form": "10-Q",
-    "filed_date": "2024-10-30",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PropertyPlantAndEquipmentNet"
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": "Depreciation"
   },
   {
     "company": "Microsoft",
@@ -752,7 +730,7 @@
     "form": "10-Q",
     "filed_date": "2025-01-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -774,7 +752,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -796,7 +774,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -818,7 +796,7 @@
     "form": "10-Q",
     "filed_date": "2025-10-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -840,7 +818,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -862,15 +840,15 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
     "company": "Microsoft",
     "ticker": "MSFT",
     "cik": "0000789019",
-    "quarter": "Q4",
-    "fiscal_year": 2026,
+    "quarter": "Q1",
+    "fiscal_year": 2027,
     "period_start": null,
     "period_end": "2026-06-30",
     "metric": "ppe_net",
@@ -879,12 +857,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
-    "accession_number": "0001193125-26-323660",
-    "form": "10-K",
-    "filed_date": "2026-07-29",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
+    "form": "10-Q",
+    "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -892,69 +870,22 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "free_cash_flow_quarterly",
-    "value": 19257000000,
+    "period_end": "2026-09-30",
+    "metric": "ppe_net",
+    "value": 346844000000,
     "unit": "USD",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "OCF (34180000000) minus capex (14923000000)"
-  },
-  {
-    "company": "Microsoft",
-    "ticker": "MSFT",
-    "cik": "0000789019",
-    "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "fcf_margin",
-    "value": 29.36189677517725,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "FCF / revenue * 100"
-  },
-  {
-    "company": "Microsoft",
-    "ticker": "MSFT",
-    "cik": "0000789019",
-    "quarter": "Q1",
-    "fiscal_year": 2026,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "capex_pct_ocf",
-    "value": 43.66003510825044,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "capex / OCF * 100"
+    "source": "SEC EDGAR XBRL Company Facts",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+    "accession_number": "0001193125-26-436133",
+    "form": "10-Q",
+    "filed_date": "2026-10-28",
+    "reported_or_estimated": "reported",
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
     "company": "Microsoft",
@@ -975,7 +906,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (22291000000) minus capex (15804000000)"
   },
@@ -998,7 +929,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1021,7 +952,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1044,7 +975,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (37044000000) minus capex (16745000000)"
   },
@@ -1067,7 +998,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1090,7 +1021,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1113,7 +1044,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (42647000000) minus capex (17079000000)"
   },
@@ -1136,7 +1067,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1159,7 +1090,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1168,7 +1099,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "free_cash_flow_quarterly",
@@ -1182,7 +1113,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45057000000) minus capex (19394000000)"
   },
@@ -1191,7 +1122,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "fcf_margin",
@@ -1205,7 +1136,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1214,7 +1145,7 @@
     "ticker": "MSFT",
     "cik": "0000789019",
     "quarter": "Q1",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "capex_pct_ocf",
@@ -1228,7 +1159,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1251,7 +1182,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (35758000000) minus capex (29876000000)"
   },
@@ -1274,7 +1205,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1297,7 +1228,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1320,7 +1251,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (46679000000) minus capex (30876000000)"
   },
@@ -1343,7 +1274,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1366,7 +1297,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1389,7 +1320,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (55441000000) minus capex (35802000000)"
   },
@@ -1412,7 +1343,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1435,7 +1366,76 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": null,
+    "derivation_note": "capex / OCF * 100"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "cik": "0000789019",
+    "quarter": "Q1",
+    "fiscal_year": 2027,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "free_cash_flow_quarterly",
+    "value": 18633000000,
+    "unit": "USD",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": null,
+    "derivation_note": "OCF (58000000000) minus capex (39367000000)"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "cik": "0000789019",
+    "quarter": "Q1",
+    "fiscal_year": 2027,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "fcf_margin",
+    "value": 20.192026354858637,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:03Z",
+    "xbrl_concept": null,
+    "derivation_note": "FCF / revenue * 100"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "cik": "0000789019",
+    "quarter": "Q1",
+    "fiscal_year": 2027,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "capex_pct_ocf",
+    "value": 67.87413793103448,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:03Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1458,7 +1458,7 @@
     "form": "10-Q",
     "filed_date": "2024-07-24",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -1480,7 +1480,7 @@
     "form": "10-Q",
     "filed_date": "2024-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -1502,7 +1502,7 @@
     "form": "10-K",
     "filed_date": "2025-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2023-12-31 cumulative (307394000000) minus 2023-09-30 cumulative (221084000000)"
   },
@@ -1525,7 +1525,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -1547,7 +1547,7 @@
     "form": "10-Q",
     "filed_date": "2024-07-24",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -1569,7 +1569,7 @@
     "form": "10-Q",
     "filed_date": "2024-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -1591,7 +1591,7 @@
     "form": "10-K",
     "filed_date": "2025-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2024-12-31 cumulative (350018000000) minus 2024-09-30 cumulative (253549000000)"
   },
@@ -1614,31 +1614,8 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
-  },
-  {
-    "company": "Alphabet",
-    "ticker": "GOOGL",
-    "cik": "0001652044",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "operating_cash_flow_quarterly",
-    "value": 30698000000,
-    "unit": "USD",
-    "source": "SEC EDGAR XBRL Company Facts",
-    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
-    "form": "10-Q",
-    "filed_date": "2025-10-30",
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
-    "derivation_note": "2024-09-30 cumulative (86186000000) minus 2024-06-30 cumulative (55488000000)"
   },
   {
     "company": "Alphabet",
@@ -1659,7 +1636,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (125299000000) minus 2024-09-30 cumulative (86186000000)"
   },
@@ -1682,7 +1659,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -1704,7 +1681,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (63897000000) minus 2025-03-31 cumulative (36150000000)"
   },
@@ -1713,7 +1690,7 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "operating_cash_flow_quarterly",
@@ -1722,12 +1699,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-09-30 cumulative (112311000000) minus 2025-06-30 cumulative (63897000000)"
   },
@@ -1750,7 +1727,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (164713000000) minus 2025-09-30 cumulative (112311000000)"
   },
@@ -1773,7 +1750,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -1795,7 +1772,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (84859000000) minus 2026-03-31 cumulative (45790000000)"
   },
@@ -1804,23 +1781,23 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "capex_quarterly",
-    "value": 13061000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "operating_cash_flow_quarterly",
+    "value": 42290000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
-    "derivation_note": "2024-09-30 cumulative (38259000000) minus 2024-06-30 cumulative (25198000000)"
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
+    "derivation_note": "2026-09-30 cumulative (127149000000) minus 2026-06-30 cumulative (84859000000)"
   },
   {
     "company": "Alphabet",
@@ -1841,7 +1818,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2024-12-31 cumulative (52535000000) minus 2024-09-30 cumulative (38259000000)"
   },
@@ -1864,7 +1841,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -1886,7 +1863,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (39643000000) minus 2025-03-31 cumulative (17197000000)"
   },
@@ -1895,7 +1872,7 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "capex_quarterly",
@@ -1904,12 +1881,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-09-30 cumulative (63596000000) minus 2025-06-30 cumulative (39643000000)"
   },
@@ -1932,7 +1909,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-12-31 cumulative (91447000000) minus 2025-09-30 cumulative (63596000000)"
   },
@@ -1955,7 +1932,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -1977,7 +1954,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (80598000000) minus 2026-03-31 cumulative (35674000000)"
   },
@@ -1986,23 +1963,23 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "depreciation_amortization_quarterly",
-    "value": 3985000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "capex_quarterly",
+    "value": 51355000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "Depreciation",
-    "derivation_note": "2024-09-30 cumulative (11106000000) minus 2024-06-30 cumulative (7121000000)"
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "derivation_note": "2026-09-30 cumulative (131953000000) minus 2026-06-30 cumulative (80598000000)"
   },
   {
     "company": "Alphabet",
@@ -2023,7 +2000,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2024-12-31 cumulative (15311000000) minus 2024-09-30 cumulative (11106000000)"
   },
@@ -2046,7 +2023,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -2068,7 +2045,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-06-30 cumulative (9485000000) minus 2025-03-31 cumulative (4487000000)"
   },
@@ -2077,7 +2054,7 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "depreciation_amortization_quarterly",
@@ -2086,12 +2063,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
-    "accession_number": "0001652044-25-000091",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-09-30 cumulative (15096000000) minus 2025-06-30 cumulative (9485000000)"
   },
@@ -2114,7 +2091,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-12-31 cumulative (21136000000) minus 2025-09-30 cumulative (15096000000)"
   },
@@ -2137,7 +2114,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -2159,9 +2136,32 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2026-06-30 cumulative (13586000000) minus 2026-03-31 cumulative (6482000000)"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "cik": "0001652044",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "depreciation_amortization_quarterly",
+    "value": 8369000000,
+    "unit": "USD",
+    "source": "SEC EDGAR XBRL Company Facts",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+    "accession_number": "0001652044-26-000084",
+    "form": "10-Q",
+    "filed_date": "2026-10-29",
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "Depreciation",
+    "derivation_note": "2026-09-30 cumulative (21955000000) minus 2026-06-30 cumulative (13586000000)"
   },
   {
     "company": "Alphabet",
@@ -2182,7 +2182,7 @@
     "form": "10-K",
     "filed_date": "2023-02-03",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2204,7 +2204,7 @@
     "form": "10-K",
     "filed_date": "2024-01-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2226,7 +2226,7 @@
     "form": "10-K",
     "filed_date": "2025-02-05",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2248,7 +2248,7 @@
     "form": "10-Q",
     "filed_date": "2024-04-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2270,7 +2270,7 @@
     "form": "10-Q",
     "filed_date": "2024-07-24",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2292,7 +2292,7 @@
     "form": "10-Q",
     "filed_date": "2024-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2314,7 +2314,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2336,77 +2336,8 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
-  },
-  {
-    "company": "Alphabet",
-    "ticker": "GOOGL",
-    "cik": "0001652044",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "free_cash_flow_quarterly",
-    "value": 17637000000,
-    "unit": "USD",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "OCF (30698000000) minus capex (13061000000)"
-  },
-  {
-    "company": "Alphabet",
-    "ticker": "GOOGL",
-    "cik": "0001652044",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "fcf_margin",
-    "value": 19.981193637558345,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "FCF / revenue * 100"
-  },
-  {
-    "company": "Alphabet",
-    "ticker": "GOOGL",
-    "cik": "0001652044",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "capex_pct_ocf",
-    "value": 42.54674571633331,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Alphabet",
@@ -2427,7 +2358,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (39113000000) minus capex (14276000000)"
   },
@@ -2450,7 +2381,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2473,7 +2404,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2496,7 +2427,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (36150000000) minus capex (17197000000)"
   },
@@ -2519,7 +2450,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2542,7 +2473,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2565,7 +2496,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (27747000000) minus capex (22446000000)"
   },
@@ -2588,7 +2519,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2597,7 +2528,7 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "free_cash_flow_quarterly",
@@ -2611,7 +2542,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (48414000000) minus capex (23953000000)"
   },
@@ -2620,7 +2551,7 @@
     "ticker": "GOOGL",
     "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "capex_pct_ocf",
@@ -2634,7 +2565,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2657,7 +2588,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (52402000000) minus capex (27851000000)"
   },
@@ -2680,7 +2611,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2703,7 +2634,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45790000000) minus capex (35674000000)"
   },
@@ -2726,7 +2657,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2749,7 +2680,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (39069000000) minus capex (44924000000)"
   },
@@ -2772,31 +2703,55 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
   {
-    "company": "Amazon",
-    "ticker": "AMZN",
-    "cik": "0001018724",
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "cik": "0001652044",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "revenue",
-    "value": 158877000000,
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "free_cash_flow_quarterly",
+    "value": -9065000000,
     "unit": "USD",
-    "source": "SEC EDGAR XBRL Company Facts",
-    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
-    "form": "10-Q",
-    "filed_date": "2025-10-31",
-    "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": null,
+    "derivation_note": "OCF (42290000000) minus capex (51355000000)"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "cik": "0001652044",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "capex_pct_ocf",
+    "value": 121.43532750059116,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": null,
+    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Amazon",
@@ -2817,7 +2772,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2024-12-31 cumulative (637959000000) minus 2024-09-30 cumulative (450167000000)"
   },
@@ -2840,7 +2795,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2862,7 +2817,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2870,7 +2825,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "revenue",
@@ -2879,12 +2834,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2906,7 +2861,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-12-31 cumulative (716924000000) minus 2025-09-30 cumulative (503538000000)"
   },
@@ -2929,7 +2884,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2951,7 +2906,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2959,22 +2914,22 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "operating_cash_flow_quarterly",
-    "value": 25971000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "revenue",
+    "value": 201944000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
     "company": "Amazon",
@@ -2995,7 +2950,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (115877000000) minus 2024-09-30 cumulative (70241000000)"
   },
@@ -3018,7 +2973,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3040,7 +2995,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3048,7 +3003,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "operating_cash_flow_quarterly",
@@ -3057,12 +3012,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3084,7 +3039,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (139514000000) minus 2025-09-30 cumulative (85055000000)"
   },
@@ -3107,7 +3062,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3129,7 +3084,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3137,22 +3092,22 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "capex_quarterly",
-    "value": 22620000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "operating_cash_flow_quarterly",
+    "value": 42422000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PaymentsToAcquireProductiveAssets"
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
     "company": "Amazon",
@@ -3173,7 +3128,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets",
     "derivation_note": "2024-12-31 cumulative (82999000000) minus 2024-09-30 cumulative (55165000000)"
   },
@@ -3196,7 +3151,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3218,7 +3173,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3226,7 +3181,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "capex_quarterly",
@@ -3235,12 +3190,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3262,7 +3217,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets",
     "derivation_note": "2025-12-31 cumulative (131819000000) minus 2025-09-30 cumulative (92297000000)"
   },
@@ -3285,7 +3240,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3307,7 +3262,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3315,22 +3270,22 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "depreciation_amortization_quarterly",
-    "value": 13442000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "capex_quarterly",
+    "value": 77259000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "DepreciationDepletionAndAmortization"
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
     "company": "Amazon",
@@ -3351,7 +3306,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2024-12-31 cumulative (52795000000) minus 2024-09-30 cumulative (37164000000)"
   },
@@ -3374,7 +3329,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3396,7 +3351,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3404,7 +3359,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "depreciation_amortization_quarterly",
@@ -3413,12 +3368,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
-    "accession_number": "0001018724-25-000123",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
     "form": "10-Q",
-    "filed_date": "2025-10-31",
+    "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3440,7 +3395,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-12-31 cumulative (65756000000) minus 2025-09-30 cumulative (46285000000)"
   },
@@ -3463,7 +3418,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3485,7 +3440,29 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": "DepreciationDepletionAndAmortization"
+  },
+  {
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "cik": "0001018724",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "depreciation_amortization_quarterly",
+    "value": 20949000000,
+    "unit": "USD",
+    "source": "SEC EDGAR XBRL Company Facts",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+    "accession_number": "0001018724-26-000040",
+    "form": "10-Q",
+    "filed_date": "2026-10-30",
+    "reported_or_estimated": "reported",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3507,7 +3484,7 @@
     "form": "10-Q",
     "filed_date": "2019-07-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3529,7 +3506,7 @@
     "form": "10-Q",
     "filed_date": "2019-10-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3551,7 +3528,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3573,7 +3550,7 @@
     "form": "10-Q",
     "filed_date": "2020-05-01",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3595,7 +3572,7 @@
     "form": "10-Q",
     "filed_date": "2020-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3617,7 +3594,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3639,7 +3616,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3661,77 +3638,8 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
-  },
-  {
-    "company": "Amazon",
-    "ticker": "AMZN",
-    "cik": "0001018724",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "free_cash_flow_quarterly",
-    "value": 3351000000,
-    "unit": "USD",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "OCF (25971000000) minus capex (22620000000)"
-  },
-  {
-    "company": "Amazon",
-    "ticker": "AMZN",
-    "cik": "0001018724",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "fcf_margin",
-    "value": 2.109178798693329,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "FCF / revenue * 100"
-  },
-  {
-    "company": "Amazon",
-    "ticker": "AMZN",
-    "cik": "0001018724",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "capex_pct_ocf",
-    "value": 87.09714681760425,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Amazon",
@@ -3752,7 +3660,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45636000000) minus capex (27834000000)"
   },
@@ -3775,7 +3683,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3798,7 +3706,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -3821,7 +3729,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (17015000000) minus capex (25019000000)"
   },
@@ -3844,7 +3752,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3867,7 +3775,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -3890,7 +3798,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (32515000000) minus capex (32183000000)"
   },
@@ -3913,7 +3821,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3936,7 +3844,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -3945,7 +3853,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "free_cash_flow_quarterly",
@@ -3959,7 +3867,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (35525000000) minus capex (35095000000)"
   },
@@ -3968,7 +3876,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "fcf_margin",
@@ -3982,7 +3890,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3991,7 +3899,7 @@
     "ticker": "AMZN",
     "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "capex_pct_ocf",
@@ -4005,7 +3913,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4028,7 +3936,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (54459000000) minus capex (39522000000)"
   },
@@ -4051,7 +3959,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4074,7 +3982,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4097,7 +4005,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (26032000000) minus capex (44203000000)"
   },
@@ -4120,7 +4028,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4143,7 +4051,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4166,7 +4074,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45387000000) minus capex (54208000000)"
   },
@@ -4189,7 +4097,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4212,31 +4120,78 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:04Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
   {
-    "company": "Meta Platforms",
-    "ticker": "META",
-    "cik": "0001326801",
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "cik": "0001018724",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-07-01",
-    "period_end": "2024-09-30",
-    "metric": "revenue",
-    "value": 40589000000,
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "free_cash_flow_quarterly",
+    "value": -34837000000,
     "unit": "USD",
-    "source": "SEC EDGAR XBRL Company Facts",
-    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
-    "form": "10-Q",
-    "filed_date": "2025-10-30",
-    "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": null,
+    "derivation_note": "OCF (42422000000) minus capex (77259000000)"
+  },
+  {
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "cik": "0001018724",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "fcf_margin",
+    "value": -17.250822010062194,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": null,
+    "derivation_note": "FCF / revenue * 100"
+  },
+  {
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "cik": "0001018724",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "capex_pct_ocf",
+    "value": 182.12012634953564,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:04Z",
+    "xbrl_concept": null,
+    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Meta Platforms",
@@ -4257,7 +4212,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2024-12-31 cumulative (164501000000) minus 2024-09-30 cumulative (116116000000)"
   },
@@ -4280,7 +4235,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4302,7 +4257,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4310,7 +4265,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-07-01",
     "period_end": "2025-09-30",
     "metric": "revenue",
@@ -4319,12 +4274,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4346,7 +4301,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-12-31 cumulative (200966000000) minus 2025-09-30 cumulative (141073000000)"
   },
@@ -4369,7 +4324,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4391,7 +4346,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4399,23 +4354,22 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "operating_cash_flow_quarterly",
-    "value": 24724000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-07-01",
+    "period_end": "2026-09-30",
+    "metric": "revenue",
+    "value": 64601000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
-    "derivation_note": "2024-09-30 cumulative (63340000000) minus 2024-06-30 cumulative (38616000000)"
+    "filed_date": "2026-10-22",
+    "reported_or_estimated": "reported",
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
     "company": "Meta Platforms",
@@ -4436,7 +4390,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (91328000000) minus 2024-09-30 cumulative (63340000000)"
   },
@@ -4459,7 +4413,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -4481,7 +4435,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (49587000000) minus 2025-03-31 cumulative (24026000000)"
   },
@@ -4490,7 +4444,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "operating_cash_flow_quarterly",
@@ -4499,12 +4453,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-09-30 cumulative (79586000000) minus 2025-06-30 cumulative (49587000000)"
   },
@@ -4527,7 +4481,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (115800000000) minus 2025-09-30 cumulative (79586000000)"
   },
@@ -4550,7 +4504,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -4572,7 +4526,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (64088000000) minus 2026-03-31 cumulative (32226000000)"
   },
@@ -4581,23 +4535,23 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "capex_quarterly",
-    "value": 8258000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "operating_cash_flow_quarterly",
+    "value": 32785000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
-    "derivation_note": "2024-09-30 cumulative (22831000000) minus 2024-06-30 cumulative (14573000000)"
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
+    "derivation_note": "2026-09-30 cumulative (96873000000) minus 2026-06-30 cumulative (64088000000)"
   },
   {
     "company": "Meta Platforms",
@@ -4618,7 +4572,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2024-12-31 cumulative (37256000000) minus 2024-09-30 cumulative (22831000000)"
   },
@@ -4641,7 +4595,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -4663,7 +4617,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (29479000000) minus 2025-03-31 cumulative (12941000000)"
   },
@@ -4672,7 +4626,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "capex_quarterly",
@@ -4681,12 +4635,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-09-30 cumulative (48308000000) minus 2025-06-30 cumulative (29479000000)"
   },
@@ -4709,7 +4663,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-12-31 cumulative (69691000000) minus 2025-09-30 cumulative (48308000000)"
   },
@@ -4732,7 +4686,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -4754,7 +4708,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (49113000000) minus 2026-03-31 cumulative (18997000000)"
   },
@@ -4763,23 +4717,23 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": "2024-06-30",
-    "period_end": "2024-09-30",
-    "metric": "depreciation_amortization_quarterly",
-    "value": 4027000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "capex_quarterly",
+    "value": 33942000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "DepreciationDepletionAndAmortization",
-    "derivation_note": "2024-09-30 cumulative (11038000000) minus 2024-06-30 cumulative (7011000000)"
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "derivation_note": "2026-09-30 cumulative (83055000000) minus 2026-06-30 cumulative (49113000000)"
   },
   {
     "company": "Meta Platforms",
@@ -4800,7 +4754,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2024-12-31 cumulative (15498000000) minus 2024-09-30 cumulative (11038000000)"
   },
@@ -4823,7 +4777,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -4845,7 +4799,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-06-30 cumulative (8242000000) minus 2025-03-31 cumulative (3900000000)"
   },
@@ -4854,7 +4808,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-06-30",
     "period_end": "2025-09-30",
     "metric": "depreciation_amortization_quarterly",
@@ -4863,12 +4817,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
-    "accession_number": "0001628280-25-047240",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
     "form": "10-Q",
-    "filed_date": "2025-10-30",
+    "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-09-30 cumulative (13205000000) minus 2025-06-30 cumulative (8242000000)"
   },
@@ -4891,7 +4845,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-12-31 cumulative (18616000000) minus 2025-09-30 cumulative (13205000000)"
   },
@@ -4914,7 +4868,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -4936,9 +4890,32 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2026-06-30 cumulative (12355000000) minus 2026-03-31 cumulative (5999000000)"
+  },
+  {
+    "company": "Meta Platforms",
+    "ticker": "META",
+    "cik": "0001326801",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": "2026-06-30",
+    "period_end": "2026-09-30",
+    "metric": "depreciation_amortization_quarterly",
+    "value": 7154000000,
+    "unit": "USD",
+    "source": "SEC EDGAR XBRL Company Facts",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "accession_number": "0001628280-26-066773",
+    "form": "10-Q",
+    "filed_date": "2026-10-22",
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": "DepreciationDepletionAndAmortization",
+    "derivation_note": "2026-09-30 cumulative (19509000000) minus 2026-06-30 cumulative (12355000000)"
   },
   {
     "company": "Meta Platforms",
@@ -4959,7 +4936,7 @@
     "form": "10-K",
     "filed_date": "2020-01-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -4981,7 +4958,7 @@
     "form": "10-Q",
     "filed_date": "2019-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5003,7 +4980,7 @@
     "form": "10-Q",
     "filed_date": "2019-07-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5025,7 +5002,7 @@
     "form": "10-Q",
     "filed_date": "2019-10-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5047,7 +5024,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5069,7 +5046,7 @@
     "form": "10-Q",
     "filed_date": "2020-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5091,7 +5068,7 @@
     "form": "10-Q",
     "filed_date": "2020-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5113,77 +5090,8 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
-  },
-  {
-    "company": "Meta Platforms",
-    "ticker": "META",
-    "cik": "0001326801",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "free_cash_flow_quarterly",
-    "value": 16466000000,
-    "unit": "USD",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "OCF (24724000000) minus capex (8258000000)"
-  },
-  {
-    "company": "Meta Platforms",
-    "ticker": "META",
-    "cik": "0001326801",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "fcf_margin",
-    "value": 40.56764147921851,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "FCF / revenue * 100"
-  },
-  {
-    "company": "Meta Platforms",
-    "ticker": "META",
-    "cik": "0001326801",
-    "quarter": "Q3",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-09-30",
-    "metric": "capex_pct_ocf",
-    "value": 33.40074421614626,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Meta Platforms",
@@ -5204,7 +5112,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (27988000000) minus capex (14425000000)"
   },
@@ -5227,7 +5135,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5250,7 +5158,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5273,7 +5181,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (24026000000) minus capex (12941000000)"
   },
@@ -5296,7 +5204,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5319,7 +5227,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5342,7 +5250,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (25561000000) minus capex (16538000000)"
   },
@@ -5365,7 +5273,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5388,7 +5296,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5397,7 +5305,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "free_cash_flow_quarterly",
@@ -5411,7 +5319,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (29999000000) minus capex (18829000000)"
   },
@@ -5420,7 +5328,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "fcf_margin",
@@ -5434,7 +5342,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5443,7 +5351,7 @@
     "ticker": "META",
     "cik": "0001326801",
     "quarter": "Q3",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-09-30",
     "metric": "capex_pct_ocf",
@@ -5457,7 +5365,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5480,7 +5388,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (36214000000) minus capex (21383000000)"
   },
@@ -5503,7 +5411,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5526,7 +5434,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5549,7 +5457,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (32226000000) minus capex (18997000000)"
   },
@@ -5572,7 +5480,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5595,7 +5503,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5618,7 +5526,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (31862000000) minus capex (30116000000)"
   },
@@ -5641,7 +5549,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5664,7 +5572,76 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": null,
+    "derivation_note": "capex / OCF * 100"
+  },
+  {
+    "company": "Meta Platforms",
+    "ticker": "META",
+    "cik": "0001326801",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "free_cash_flow_quarterly",
+    "value": -1157000000,
+    "unit": "USD",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": null,
+    "derivation_note": "OCF (32785000000) minus capex (33942000000)"
+  },
+  {
+    "company": "Meta Platforms",
+    "ticker": "META",
+    "cik": "0001326801",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "fcf_margin",
+    "value": -1.7909939474621137,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:05Z",
+    "xbrl_concept": null,
+    "derivation_note": "FCF / revenue * 100"
+  },
+  {
+    "company": "Meta Platforms",
+    "ticker": "META",
+    "cik": "0001326801",
+    "quarter": "Q3",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-30",
+    "metric": "capex_pct_ocf",
+    "value": 103.52905292054292,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:05Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5687,7 +5664,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5709,7 +5686,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2025-01-26 cumulative (130497000000) minus 2024-10-27 cumulative (91166000000)"
   },
@@ -5732,7 +5709,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5754,7 +5731,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5776,7 +5753,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5798,7 +5775,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2026-01-25 cumulative (215938000000) minus 2025-10-26 cumulative (147811000000)"
   },
@@ -5821,7 +5798,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5843,7 +5820,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5865,7 +5842,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -5887,7 +5864,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2025-01-26 cumulative (97858000000) minus 2024-10-27 cumulative (69135000000)"
   },
@@ -5910,7 +5887,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -5932,7 +5909,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -5954,7 +5931,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -5976,7 +5953,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2026-01-25 cumulative (153463000000) minus 2025-10-26 cumulative (102370000000)"
   },
@@ -5999,7 +5976,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6021,7 +5998,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6043,7 +6020,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6065,7 +6042,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue",
     "derivation_note": "2025-01-26 cumulative (32639000000) minus 2024-10-27 cumulative (22031000000)"
   },
@@ -6088,7 +6065,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6110,7 +6087,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6132,7 +6109,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6154,7 +6131,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue",
     "derivation_note": "2026-01-25 cumulative (62475000000) minus 2025-10-26 cumulative (45441000000)"
   },
@@ -6177,7 +6154,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6199,7 +6176,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6221,7 +6198,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6243,7 +6220,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss",
     "derivation_note": "2025-01-26 cumulative (81453000000) minus 2024-10-27 cumulative (57419000000)"
   },
@@ -6266,7 +6243,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6288,7 +6265,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6310,7 +6287,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6332,7 +6309,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss",
     "derivation_note": "2026-01-25 cumulative (130387000000) minus 2025-10-26 cumulative (86088000000)"
   },
@@ -6355,7 +6332,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6377,7 +6354,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6399,7 +6376,7 @@
     "form": "10-Q",
     "filed_date": "2024-11-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6421,7 +6398,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6443,7 +6420,7 @@
     "form": "10-Q",
     "filed_date": "2025-05-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6465,7 +6442,7 @@
     "form": "10-Q",
     "filed_date": "2025-08-27",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6487,7 +6464,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6509,7 +6486,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6531,7 +6508,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6553,7 +6530,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6575,7 +6552,7 @@
     "form": "10-Q",
     "filed_date": "2024-11-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6597,7 +6574,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6619,7 +6596,7 @@
     "form": "10-Q",
     "filed_date": "2025-05-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6641,7 +6618,7 @@
     "form": "10-Q",
     "filed_date": "2025-08-27",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6663,7 +6640,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6685,7 +6662,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6707,7 +6684,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6729,7 +6706,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6751,32 +6728,9 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "not_disclosed",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:06Z",
     "xbrl_concept": null,
     "derivation_note": "Not available as a standardized us-gaap XBRL concept comparable across periods. Requires a Phase-2 earnings-release source."
-  },
-  {
-    "company": "Micron Technology",
-    "ticker": "MU",
-    "cik": "0000723125",
-    "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "revenue",
-    "value": 7750000000,
-    "unit": "USD",
-    "source": "SEC EDGAR XBRL Company Facts",
-    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
-    "form": "10-K",
-    "filed_date": "2025-10-03",
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-    "derivation_note": "2024-08-29 cumulative (25111000000) minus 2024-05-30 cumulative (17361000000)"
   },
   {
     "company": "Micron Technology",
@@ -6797,7 +6751,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6819,7 +6773,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6841,7 +6795,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6849,7 +6803,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "revenue",
@@ -6858,12 +6812,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-08-28 cumulative (37378000000) minus 2025-05-29 cumulative (26063000000)"
   },
@@ -6886,7 +6840,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6908,7 +6862,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6930,7 +6884,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6938,23 +6892,23 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "gross_profit",
-    "value": 2737000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "revenue",
+    "value": 54229000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "GrossProfit",
-    "derivation_note": "2024-08-29 cumulative (5613000000) minus 2024-05-30 cumulative (2876000000)"
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "derivation_note": "2026-09-03 cumulative (133188000000) minus 2026-05-28 cumulative (78959000000)"
   },
   {
     "company": "Micron Technology",
@@ -6975,7 +6929,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6997,7 +6951,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7019,7 +6973,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7027,7 +6981,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "gross_profit",
@@ -7036,12 +6990,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2025-08-28 cumulative (14873000000) minus 2025-05-29 cumulative (9819000000)"
   },
@@ -7064,7 +7018,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7086,7 +7040,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7108,7 +7062,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7116,23 +7070,23 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "cost_of_revenue_quarterly",
-    "value": 5013000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "gross_profit",
+    "value": 47047000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "CostOfGoodsAndServicesSold",
-    "derivation_note": "2024-08-29 cumulative (19498000000) minus 2024-05-30 cumulative (14485000000)"
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "GrossProfit",
+    "derivation_note": "2026-09-03 cumulative (107504000000) minus 2026-05-28 cumulative (60457000000)"
   },
   {
     "company": "Micron Technology",
@@ -7153,7 +7107,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7175,7 +7129,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7197,7 +7151,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7205,7 +7159,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "cost_of_revenue_quarterly",
@@ -7214,12 +7168,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold",
     "derivation_note": "2025-08-28 cumulative (22505000000) minus 2025-05-29 cumulative (16244000000)"
   },
@@ -7242,7 +7196,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7264,7 +7218,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7286,7 +7240,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7294,22 +7248,23 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-08-29",
-    "metric": "inventory",
-    "value": 8875000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "cost_of_revenue_quarterly",
+    "value": 7182000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
-    "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "InventoryNet"
+    "filed_date": "2026-10-09",
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "CostOfGoodsAndServicesSold",
+    "derivation_note": "2026-09-03 cumulative (25684000000) minus 2026-05-28 cumulative (18502000000)"
   },
   {
     "company": "Micron Technology",
@@ -7330,7 +7285,7 @@
     "form": "10-Q",
     "filed_date": "2024-12-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7352,7 +7307,7 @@
     "form": "10-Q",
     "filed_date": "2025-03-21",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7374,14 +7329,14 @@
     "form": "10-Q",
     "filed_date": "2025-06-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
     "company": "Micron Technology",
     "ticker": "MU",
     "cik": "0000723125",
-    "quarter": "Q3",
+    "quarter": "Q4",
     "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-08-28",
@@ -7391,12 +7346,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/0000723125-26-000015-index.htm",
-    "accession_number": "0000723125-26-000015",
-    "form": "10-Q",
-    "filed_date": "2026-06-25",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
+    "form": "10-K",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7418,7 +7373,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7440,7 +7395,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7462,7 +7417,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7470,23 +7425,22 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "operating_cash_flow_quarterly",
-    "value": 3405000000,
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-03",
+    "metric": "inventory",
+    "value": 10372000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
-    "derivation_note": "2024-08-29 cumulative (8507000000) minus 2024-05-30 cumulative (5102000000)"
+    "filed_date": "2026-10-09",
+    "reported_or_estimated": "reported",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "InventoryNet"
   },
   {
     "company": "Micron Technology",
@@ -7507,7 +7461,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -7529,7 +7483,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-02-27 cumulative (7186000000) minus 2024-11-28 cumulative (3244000000)"
   },
@@ -7552,7 +7506,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-05-29 cumulative (11795000000) minus 2025-02-27 cumulative (7186000000)"
   },
@@ -7561,7 +7515,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "operating_cash_flow_quarterly",
@@ -7570,12 +7524,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-08-28 cumulative (17525000000) minus 2025-05-29 cumulative (11795000000)"
   },
@@ -7598,7 +7552,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -7620,7 +7574,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-02-26 cumulative (20314000000) minus 2025-11-27 cumulative (8411000000)"
   },
@@ -7643,7 +7597,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-05-28 cumulative (45702000000) minus 2026-02-26 cumulative (20314000000)"
   },
@@ -7652,23 +7606,23 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "capex_quarterly",
-    "value": 3120000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "operating_cash_flow_quarterly",
+    "value": 43973000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
-    "derivation_note": "2024-08-29 cumulative (8386000000) minus 2024-05-30 cumulative (5266000000)"
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
+    "derivation_note": "2026-09-03 cumulative (89675000000) minus 2026-05-28 cumulative (45702000000)"
   },
   {
     "company": "Micron Technology",
@@ -7689,7 +7643,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -7711,7 +7665,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-02-27 cumulative (7261000000) minus 2024-11-28 cumulative (3206000000)"
   },
@@ -7734,7 +7688,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-05-29 cumulative (10199000000) minus 2025-02-27 cumulative (7261000000)"
   },
@@ -7743,7 +7697,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "capex_quarterly",
@@ -7752,12 +7706,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-08-28 cumulative (15857000000) minus 2025-05-29 cumulative (10199000000)"
   },
@@ -7780,7 +7734,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -7802,7 +7756,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-02-26 cumulative (11776000000) minus 2025-11-27 cumulative (5389000000)"
   },
@@ -7825,7 +7779,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-05-28 cumulative (19602000000) minus 2026-02-26 cumulative (11776000000)"
   },
@@ -7834,23 +7788,23 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": "2024-05-30",
-    "period_end": "2024-08-29",
-    "metric": "depreciation_amortization_quarterly",
-    "value": 1986000000,
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "capex_quarterly",
+    "value": 11110000000,
     "unit": "USD",
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": "DepreciationDepletionAndAmortization",
-    "derivation_note": "2024-08-29 cumulative (7780000000) minus 2024-05-30 cumulative (5794000000)"
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "derivation_note": "2026-09-03 cumulative (30712000000) minus 2026-05-28 cumulative (19602000000)"
   },
   {
     "company": "Micron Technology",
@@ -7871,7 +7825,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -7893,7 +7847,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -7915,7 +7869,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -7923,7 +7877,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": "2025-05-29",
     "period_end": "2025-08-28",
     "metric": "depreciation_amortization_quarterly",
@@ -7932,12 +7886,12 @@
     "source": "SEC EDGAR XBRL Company Facts",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
     "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
-    "accession_number": "0000723125-25-000028",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
     "form": "10-K",
-    "filed_date": "2025-10-03",
+    "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-08-28 cumulative (8352000000) minus 2025-05-29 cumulative (6203000000)"
   },
@@ -7960,7 +7914,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -7982,7 +7936,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8004,8 +7958,31 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
+  },
+  {
+    "company": "Micron Technology",
+    "ticker": "MU",
+    "cik": "0000723125",
+    "quarter": "Q4",
+    "fiscal_year": 2026,
+    "period_start": "2026-05-28",
+    "period_end": "2026-09-03",
+    "metric": "depreciation_amortization_quarterly",
+    "value": 2641000000,
+    "unit": "USD",
+    "source": "SEC EDGAR XBRL Company Facts",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+    "api_source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+    "filing_source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+    "accession_number": "0000723125-26-000023",
+    "form": "10-K",
+    "filed_date": "2026-10-09",
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": "DepreciationDepletionAndAmortization",
+    "derivation_note": "2026-09-03 cumulative (9503000000) minus 2026-05-28 cumulative (6862000000)"
   },
   {
     "company": "Micron Technology",
@@ -8026,78 +8003,9 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "not_disclosed",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "Not available as a standardized us-gaap XBRL concept. Requires a Phase-2 earnings-release source."
-  },
-  {
-    "company": "Micron Technology",
-    "ticker": "MU",
-    "cik": "0000723125",
-    "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-08-29",
-    "metric": "free_cash_flow_quarterly",
-    "value": 285000000,
-    "unit": "USD",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "OCF (3405000000) minus capex (3120000000)"
-  },
-  {
-    "company": "Micron Technology",
-    "ticker": "MU",
-    "cik": "0000723125",
-    "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-08-29",
-    "metric": "fcf_margin",
-    "value": 3.6774193548387095,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "FCF / revenue * 100"
-  },
-  {
-    "company": "Micron Technology",
-    "ticker": "MU",
-    "cik": "0000723125",
-    "quarter": "Q4",
-    "fiscal_year": 2025,
-    "period_start": null,
-    "period_end": "2024-08-29",
-    "metric": "capex_pct_ocf",
-    "value": 91.62995594713657,
-    "unit": "percent",
-    "source": "Calculated from SEC EDGAR XBRL Company Facts",
-    "source_url": null,
-    "api_source_url": null,
-    "filing_source_url": null,
-    "accession_number": null,
-    "form": null,
-    "filed_date": null,
-    "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
-    "xbrl_concept": null,
-    "derivation_note": "capex / OCF * 100"
   },
   {
     "company": "Micron Technology",
@@ -8118,7 +8026,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (3244000000) minus capex (3206000000)"
   },
@@ -8141,7 +8049,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8164,7 +8072,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8187,7 +8095,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (3942000000) minus capex (4055000000)"
   },
@@ -8210,7 +8118,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8233,7 +8141,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8256,7 +8164,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (4609000000) minus capex (2938000000)"
   },
@@ -8279,7 +8187,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8302,7 +8210,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8311,7 +8219,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-08-28",
     "metric": "free_cash_flow_quarterly",
@@ -8325,7 +8233,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (5730000000) minus capex (5658000000)"
   },
@@ -8334,7 +8242,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-08-28",
     "metric": "fcf_margin",
@@ -8348,7 +8256,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8357,7 +8265,7 @@
     "ticker": "MU",
     "cik": "0000723125",
     "quarter": "Q4",
-    "fiscal_year": 2025,
+    "fiscal_year": 2026,
     "period_start": null,
     "period_end": "2025-08-28",
     "metric": "capex_pct_ocf",
@@ -8371,7 +8279,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8394,7 +8302,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (8411000000) minus capex (5389000000)"
   },
@@ -8417,7 +8325,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8440,7 +8348,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8463,7 +8371,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (11903000000) minus capex (6387000000)"
   },
@@ -8486,7 +8394,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8509,7 +8417,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8532,7 +8440,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (25388000000) minus capex (7826000000)"
   },
@@ -8555,7 +8463,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8578,7 +8486,76 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-09-12T13:59:07Z",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": null,
+    "derivation_note": "capex / OCF * 100"
+  },
+  {
+    "company": "Micron Technology",
+    "ticker": "MU",
+    "cik": "0000723125",
+    "quarter": "Q4",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-03",
+    "metric": "free_cash_flow_quarterly",
+    "value": 32863000000,
+    "unit": "USD",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": null,
+    "derivation_note": "OCF (43973000000) minus capex (11110000000)"
+  },
+  {
+    "company": "Micron Technology",
+    "ticker": "MU",
+    "cik": "0000723125",
+    "quarter": "Q4",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-03",
+    "metric": "fcf_margin",
+    "value": 60.600416751184795,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:07Z",
+    "xbrl_concept": null,
+    "derivation_note": "FCF / revenue * 100"
+  },
+  {
+    "company": "Micron Technology",
+    "ticker": "MU",
+    "cik": "0000723125",
+    "quarter": "Q4",
+    "fiscal_year": 2026,
+    "period_start": null,
+    "period_end": "2026-09-03",
+    "metric": "capex_pct_ocf",
+    "value": 25.265503831896847,
+    "unit": "percent",
+    "source": "Calculated from SEC EDGAR XBRL Company Facts",
+    "source_url": null,
+    "api_source_url": null,
+    "filing_source_url": null,
+    "accession_number": null,
+    "form": null,
+    "filed_date": null,
+    "reported_or_estimated": "calculated",
+    "last_updated": "2026-11-29T22:30:07Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   }
