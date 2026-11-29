@@ -535,7 +535,7 @@ const CONFIG = {
    All figures below are illustrative placeholders, not real
    reported financials.
    ============================================================ */
-const QUARTERS = ["Q3'24","Q4'24","Q1'25","Q2'25","Q3'25","Q4'25","Q1'26","Q2'26"];
+let QUARTERS = ["Q3'24","Q4'24","Q1'25","Q2'25","Q3'25","Q4'25","Q1'26","Q2'26"]; // fallback demo labels; replaced by live period ends in loadData() when mode is json/api
 
 let HYPERSCALERS = {
   MSFT: {
@@ -742,6 +742,18 @@ async function loadData(){
     raw = await resp.json();
 
     const reshaped = reshapeData(raw);
+    // Derive quarter labels from the live data's actual period ends
+    // (MSFT's ends are clean calendar quarters), so charts stop
+    // showing stale demo labels like Q2'26 when the data has moved on.
+    try {
+      const liveEnds = [...new Set(raw.filter(r=>r && r.ticker==='MSFT' && r.period_end).map(r=>r.period_end))].sort().slice(-8);
+      if (liveEnds.length === 8) {
+        QUARTERS = liveEnds.map(e => {
+          const parts = e.split('-').map(Number);
+          return `Q${Math.floor((parts[1]-1)/3)+1}'${String(parts[0]).slice(2)}`;
+        });
+      }
+    } catch(e) { /* keep fallback labels */ }
     if(!reshaped){
       window.__LIVE_DATA_FAILED = true;
       window.__LIVE_DATA_FAIL_REASON = `${CONFIG.dataSource.path||CONFIG.dataSource.url} loaded but contained no usable financial records (${Array.isArray(raw)?raw.length:0} records found).`;
