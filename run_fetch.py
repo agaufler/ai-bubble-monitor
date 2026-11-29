@@ -1,8 +1,1 @@
-import sys, os
-os.chdir("/Users/hauflerfamily/Downloads/ai-bubble")
-sys.argv = [
-    "fetch_sec_data.py",
-    "--user-agent", "Artem Gaufler arnold.gaufler@gmail.com",
-    "--out-dir", "./data",
-]
-exec(open("fetch_sec_data.py").read())
+aW1wb3J0IHN5cywgb3MKb3MuY2hkaXIob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQpzeXMuYXJndiA9IFsKICAgICJmZXRjaF9zZWNfZGF0YS5weSIsCiAgICAiLS11c2VyLWFnZW50IiwgIkFydGVtIEdhdWZsZXIgYXJub2xkLmdhdWZsZXJAZ21haWwuY29tIiwKICAgICItLW91dC1kaXIiLCAiLi9kYXRhIiwKXQpleGVjKG9wZW4oImZldGNoX3NlY19kYXRhLnB5IikucmVhZCgpKQo=
