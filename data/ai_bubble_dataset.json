@@ -18,7 +18,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -40,7 +40,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -62,7 +62,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-06-30 cumulative (281724000000) minus 2025-03-31 cumulative (205283000000)"
   },
@@ -85,7 +85,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -107,7 +107,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -129,7 +129,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -151,7 +151,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2026-06-30 cumulative (331839000000) minus 2026-03-31 cumulative (241832000000)"
   },
@@ -174,7 +174,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -196,7 +196,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -218,7 +218,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -240,7 +240,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (136162000000) minus 2025-03-31 cumulative (93515000000)"
   },
@@ -263,7 +263,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -285,7 +285,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -307,7 +307,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -329,7 +329,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (182935000000) minus 2026-03-31 cumulative (127494000000)"
   },
@@ -352,7 +352,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -374,7 +374,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -396,7 +396,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -418,7 +418,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (64551000000) minus 2025-03-31 cumulative (47472000000)"
   },
@@ -441,7 +441,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -463,7 +463,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -485,7 +485,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -507,7 +507,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (115948000000) minus 2026-03-31 cumulative (80146000000)"
   },
@@ -530,7 +530,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -552,7 +552,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -574,7 +574,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -596,7 +596,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-06-30 cumulative (22000000000) minus 2025-03-31 cumulative (15700000000)"
   },
@@ -619,7 +619,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -641,7 +641,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -663,7 +663,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -685,7 +685,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2026-06-30 cumulative (34300000000) minus 2026-03-31 cumulative (24000000000)"
   },
@@ -708,7 +708,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -730,7 +730,7 @@
     "form": "10-Q",
     "filed_date": "2025-01-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -752,7 +752,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -774,7 +774,7 @@
     "form": "10-K",
     "filed_date": "2026-07-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -796,7 +796,7 @@
     "form": "10-Q",
     "filed_date": "2025-10-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -818,7 +818,7 @@
     "form": "10-Q",
     "filed_date": "2026-01-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -840,7 +840,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -862,7 +862,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -884,7 +884,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -906,7 +906,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (22291000000) minus capex (15804000000)"
   },
@@ -929,7 +929,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -952,7 +952,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -975,7 +975,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (37044000000) minus capex (16745000000)"
   },
@@ -998,7 +998,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1021,7 +1021,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1044,7 +1044,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (42647000000) minus capex (17079000000)"
   },
@@ -1067,7 +1067,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1090,7 +1090,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1113,7 +1113,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45057000000) minus capex (19394000000)"
   },
@@ -1136,7 +1136,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1159,7 +1159,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1182,7 +1182,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (35758000000) minus capex (29876000000)"
   },
@@ -1205,7 +1205,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1228,7 +1228,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1251,7 +1251,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (46679000000) minus capex (30876000000)"
   },
@@ -1274,7 +1274,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1297,7 +1297,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1320,7 +1320,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (55441000000) minus capex (35802000000)"
   },
@@ -1343,7 +1343,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1366,7 +1366,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1389,7 +1389,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (58000000000) minus capex (39367000000)"
   },
@@ -1412,7 +1412,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -1435,7 +1435,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:10Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -1458,7 +1458,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2024-12-31 cumulative (350018000000) minus 2024-09-30 cumulative (253549000000)"
   },
@@ -1481,7 +1481,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1503,7 +1503,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1525,7 +1525,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1547,7 +1547,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2025-12-31 cumulative (402836000000) minus 2025-09-30 cumulative (289007000000)"
   },
@@ -1570,7 +1570,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1592,7 +1592,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1614,7 +1614,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -1636,7 +1636,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (125299000000) minus 2024-09-30 cumulative (86186000000)"
   },
@@ -1659,7 +1659,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -1681,7 +1681,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (63897000000) minus 2025-03-31 cumulative (36150000000)"
   },
@@ -1704,7 +1704,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-09-30 cumulative (112311000000) minus 2025-06-30 cumulative (63897000000)"
   },
@@ -1727,7 +1727,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (164713000000) minus 2025-09-30 cumulative (112311000000)"
   },
@@ -1750,7 +1750,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -1772,7 +1772,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (84859000000) minus 2026-03-31 cumulative (45790000000)"
   },
@@ -1795,7 +1795,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-09-30 cumulative (127149000000) minus 2026-06-30 cumulative (84859000000)"
   },
@@ -1818,7 +1818,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2024-12-31 cumulative (52535000000) minus 2024-09-30 cumulative (38259000000)"
   },
@@ -1841,7 +1841,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -1863,7 +1863,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (39643000000) minus 2025-03-31 cumulative (17197000000)"
   },
@@ -1886,7 +1886,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-09-30 cumulative (63596000000) minus 2025-06-30 cumulative (39643000000)"
   },
@@ -1909,7 +1909,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-12-31 cumulative (91447000000) minus 2025-09-30 cumulative (63596000000)"
   },
@@ -1932,7 +1932,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -1954,7 +1954,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (80598000000) minus 2026-03-31 cumulative (35674000000)"
   },
@@ -1977,7 +1977,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-09-30 cumulative (131953000000) minus 2026-06-30 cumulative (80598000000)"
   },
@@ -2000,7 +2000,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2024-12-31 cumulative (15311000000) minus 2024-09-30 cumulative (11106000000)"
   },
@@ -2023,7 +2023,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -2045,7 +2045,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-06-30 cumulative (9485000000) minus 2025-03-31 cumulative (4487000000)"
   },
@@ -2068,7 +2068,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-09-30 cumulative (15096000000) minus 2025-06-30 cumulative (9485000000)"
   },
@@ -2091,7 +2091,7 @@
     "form": "10-K",
     "filed_date": "2026-02-05",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2025-12-31 cumulative (21136000000) minus 2025-09-30 cumulative (15096000000)"
   },
@@ -2114,7 +2114,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation"
   },
   {
@@ -2136,7 +2136,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-23",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2026-06-30 cumulative (13586000000) minus 2026-03-31 cumulative (6482000000)"
   },
@@ -2159,7 +2159,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "Depreciation",
     "derivation_note": "2026-09-30 cumulative (21955000000) minus 2026-06-30 cumulative (13586000000)"
   },
@@ -2182,7 +2182,7 @@
     "form": "10-K",
     "filed_date": "2023-02-03",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2204,7 +2204,7 @@
     "form": "10-K",
     "filed_date": "2024-01-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2226,7 +2226,7 @@
     "form": "10-K",
     "filed_date": "2025-02-05",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2248,7 +2248,7 @@
     "form": "10-Q",
     "filed_date": "2024-04-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2270,7 +2270,7 @@
     "form": "10-Q",
     "filed_date": "2024-07-24",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2292,7 +2292,7 @@
     "form": "10-Q",
     "filed_date": "2024-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2314,7 +2314,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2336,7 +2336,7 @@
     "form": "10-Q",
     "filed_date": "2025-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -2358,7 +2358,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (39113000000) minus capex (14276000000)"
   },
@@ -2381,7 +2381,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2404,7 +2404,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2427,7 +2427,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (36150000000) minus capex (17197000000)"
   },
@@ -2450,7 +2450,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2473,7 +2473,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2496,7 +2496,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (27747000000) minus capex (22446000000)"
   },
@@ -2519,7 +2519,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2542,7 +2542,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2565,7 +2565,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (48414000000) minus capex (23953000000)"
   },
@@ -2588,7 +2588,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2611,7 +2611,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2634,7 +2634,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (52402000000) minus capex (27851000000)"
   },
@@ -2657,7 +2657,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2680,7 +2680,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2703,7 +2703,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45790000000) minus capex (35674000000)"
   },
@@ -2726,7 +2726,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2749,7 +2749,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2772,7 +2772,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (39069000000) minus capex (44924000000)"
   },
@@ -2795,7 +2795,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2818,7 +2818,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2841,7 +2841,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (42290000000) minus capex (51355000000)"
   },
@@ -2864,7 +2864,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -2887,7 +2887,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:10Z",
+    "last_updated": "2026-12-01T03:32:11Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -2910,7 +2910,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2024-12-31 cumulative (637959000000) minus 2024-09-30 cumulative (450167000000)"
   },
@@ -2933,7 +2933,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2955,7 +2955,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2977,7 +2977,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -2999,7 +2999,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-12-31 cumulative (716924000000) minus 2025-09-30 cumulative (503538000000)"
   },
@@ -3022,7 +3022,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -3044,7 +3044,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -3066,7 +3066,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -3088,7 +3088,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (115877000000) minus 2024-09-30 cumulative (70241000000)"
   },
@@ -3111,7 +3111,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3133,7 +3133,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3155,7 +3155,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3177,7 +3177,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (139514000000) minus 2025-09-30 cumulative (85055000000)"
   },
@@ -3200,7 +3200,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3222,7 +3222,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3244,7 +3244,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -3266,7 +3266,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets",
     "derivation_note": "2024-12-31 cumulative (82999000000) minus 2024-09-30 cumulative (55165000000)"
   },
@@ -3289,7 +3289,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3311,7 +3311,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3333,7 +3333,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3355,7 +3355,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets",
     "derivation_note": "2025-12-31 cumulative (131819000000) minus 2025-09-30 cumulative (92297000000)"
   },
@@ -3378,7 +3378,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3400,7 +3400,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3422,7 +3422,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PaymentsToAcquireProductiveAssets"
   },
   {
@@ -3444,7 +3444,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2024-12-31 cumulative (52795000000) minus 2024-09-30 cumulative (37164000000)"
   },
@@ -3467,7 +3467,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3489,7 +3489,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3511,7 +3511,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3533,7 +3533,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-12-31 cumulative (65756000000) minus 2025-09-30 cumulative (46285000000)"
   },
@@ -3556,7 +3556,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3578,7 +3578,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3600,7 +3600,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -3622,7 +3622,7 @@
     "form": "10-Q",
     "filed_date": "2019-07-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3644,7 +3644,7 @@
     "form": "10-Q",
     "filed_date": "2019-10-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3666,7 +3666,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3688,7 +3688,7 @@
     "form": "10-Q",
     "filed_date": "2020-05-01",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3710,7 +3710,7 @@
     "form": "10-Q",
     "filed_date": "2020-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3732,7 +3732,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3754,7 +3754,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3776,7 +3776,7 @@
     "form": "10-K",
     "filed_date": "2026-02-06",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -3798,7 +3798,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45636000000) minus capex (27834000000)"
   },
@@ -3821,7 +3821,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3844,7 +3844,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -3867,7 +3867,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (17015000000) minus capex (25019000000)"
   },
@@ -3890,7 +3890,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3913,7 +3913,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -3936,7 +3936,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (32515000000) minus capex (32183000000)"
   },
@@ -3959,7 +3959,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -3982,7 +3982,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4005,7 +4005,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (35525000000) minus capex (35095000000)"
   },
@@ -4028,7 +4028,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4051,7 +4051,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4074,7 +4074,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (54459000000) minus capex (39522000000)"
   },
@@ -4097,7 +4097,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4120,7 +4120,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4143,7 +4143,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (26032000000) minus capex (44203000000)"
   },
@@ -4166,7 +4166,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4189,7 +4189,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4212,7 +4212,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (45387000000) minus capex (54208000000)"
   },
@@ -4235,7 +4235,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4258,7 +4258,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4281,7 +4281,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (42422000000) minus capex (77259000000)"
   },
@@ -4304,7 +4304,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -4327,7 +4327,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:11Z",
+    "last_updated": "2026-12-01T03:32:12Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -4350,7 +4350,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2024-12-31 cumulative (164501000000) minus 2024-09-30 cumulative (116116000000)"
   },
@@ -4373,7 +4373,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4395,7 +4395,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4417,7 +4417,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4439,7 +4439,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-12-31 cumulative (200966000000) minus 2025-09-30 cumulative (141073000000)"
   },
@@ -4462,7 +4462,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4484,7 +4484,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4506,7 +4506,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -4528,7 +4528,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2024-12-31 cumulative (91328000000) minus 2024-09-30 cumulative (63340000000)"
   },
@@ -4551,7 +4551,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -4573,7 +4573,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-06-30 cumulative (49587000000) minus 2025-03-31 cumulative (24026000000)"
   },
@@ -4596,7 +4596,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-09-30 cumulative (79586000000) minus 2025-06-30 cumulative (49587000000)"
   },
@@ -4619,7 +4619,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-12-31 cumulative (115800000000) minus 2025-09-30 cumulative (79586000000)"
   },
@@ -4642,7 +4642,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -4664,7 +4664,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-06-30 cumulative (64088000000) minus 2026-03-31 cumulative (32226000000)"
   },
@@ -4687,7 +4687,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-09-30 cumulative (96873000000) minus 2026-06-30 cumulative (64088000000)"
   },
@@ -4710,7 +4710,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2024-12-31 cumulative (37256000000) minus 2024-09-30 cumulative (22831000000)"
   },
@@ -4733,7 +4733,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -4755,7 +4755,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-06-30 cumulative (29479000000) minus 2025-03-31 cumulative (12941000000)"
   },
@@ -4778,7 +4778,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-09-30 cumulative (48308000000) minus 2025-06-30 cumulative (29479000000)"
   },
@@ -4801,7 +4801,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-12-31 cumulative (69691000000) minus 2025-09-30 cumulative (48308000000)"
   },
@@ -4824,7 +4824,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -4846,7 +4846,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-06-30 cumulative (49113000000) minus 2026-03-31 cumulative (18997000000)"
   },
@@ -4869,7 +4869,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-09-30 cumulative (83055000000) minus 2026-06-30 cumulative (49113000000)"
   },
@@ -4892,7 +4892,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2024-12-31 cumulative (15498000000) minus 2024-09-30 cumulative (11038000000)"
   },
@@ -4915,7 +4915,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -4937,7 +4937,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-06-30 cumulative (8242000000) minus 2025-03-31 cumulative (3900000000)"
   },
@@ -4960,7 +4960,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-09-30 cumulative (13205000000) minus 2025-06-30 cumulative (8242000000)"
   },
@@ -4983,7 +4983,7 @@
     "form": "10-K",
     "filed_date": "2026-01-29",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-12-31 cumulative (18616000000) minus 2025-09-30 cumulative (13205000000)"
   },
@@ -5006,7 +5006,7 @@
     "form": "10-Q",
     "filed_date": "2026-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -5028,7 +5028,7 @@
     "form": "10-Q",
     "filed_date": "2026-07-30",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2026-06-30 cumulative (12355000000) minus 2026-03-31 cumulative (5999000000)"
   },
@@ -5051,7 +5051,7 @@
     "form": "10-Q",
     "filed_date": "2026-10-22",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2026-09-30 cumulative (19509000000) minus 2026-06-30 cumulative (12355000000)"
   },
@@ -5074,7 +5074,7 @@
     "form": "10-K",
     "filed_date": "2020-01-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5096,7 +5096,7 @@
     "form": "10-Q",
     "filed_date": "2019-04-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5118,7 +5118,7 @@
     "form": "10-Q",
     "filed_date": "2019-07-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5140,7 +5140,7 @@
     "form": "10-Q",
     "filed_date": "2019-10-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5162,7 +5162,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5184,7 +5184,7 @@
     "form": "10-Q",
     "filed_date": "2020-04-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5206,7 +5206,7 @@
     "form": "10-Q",
     "filed_date": "2020-07-31",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5228,7 +5228,7 @@
     "form": "10-Q",
     "filed_date": "2020-10-30",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": "PropertyPlantAndEquipmentNet"
   },
   {
@@ -5250,7 +5250,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (27988000000) minus capex (14425000000)"
   },
@@ -5273,7 +5273,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5296,7 +5296,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5319,7 +5319,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (24026000000) minus capex (12941000000)"
   },
@@ -5342,7 +5342,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5365,7 +5365,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5388,7 +5388,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (25561000000) minus capex (16538000000)"
   },
@@ -5411,7 +5411,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5434,7 +5434,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5457,7 +5457,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (29999000000) minus capex (18829000000)"
   },
@@ -5480,7 +5480,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5503,7 +5503,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5526,7 +5526,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (36214000000) minus capex (21383000000)"
   },
@@ -5549,7 +5549,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5572,7 +5572,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5595,7 +5595,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (32226000000) minus capex (18997000000)"
   },
@@ -5618,7 +5618,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5641,7 +5641,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5664,7 +5664,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (31862000000) minus capex (30116000000)"
   },
@@ -5687,7 +5687,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5710,7 +5710,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5733,7 +5733,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (32785000000) minus capex (33942000000)"
   },
@@ -5756,7 +5756,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -5779,7 +5779,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:12Z",
+    "last_updated": "2026-12-01T03:32:13Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -5802,7 +5802,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5824,7 +5824,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2025-01-26 cumulative (130497000000) minus 2024-10-27 cumulative (91166000000)"
   },
@@ -5847,7 +5847,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5869,7 +5869,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5891,7 +5891,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5913,7 +5913,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues",
     "derivation_note": "2026-01-25 cumulative (215938000000) minus 2025-10-26 cumulative (147811000000)"
   },
@@ -5936,7 +5936,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5958,7 +5958,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "Revenues"
   },
   {
@@ -5980,7 +5980,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6002,7 +6002,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2025-01-26 cumulative (97858000000) minus 2024-10-27 cumulative (69135000000)"
   },
@@ -6025,7 +6025,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6047,7 +6047,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6069,7 +6069,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6091,7 +6091,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2026-01-25 cumulative (153463000000) minus 2025-10-26 cumulative (102370000000)"
   },
@@ -6114,7 +6114,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6136,7 +6136,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -6158,7 +6158,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6180,7 +6180,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue",
     "derivation_note": "2025-01-26 cumulative (32639000000) minus 2024-10-27 cumulative (22031000000)"
   },
@@ -6203,7 +6203,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6225,7 +6225,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6247,7 +6247,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6269,7 +6269,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue",
     "derivation_note": "2026-01-25 cumulative (62475000000) minus 2025-10-26 cumulative (45441000000)"
   },
@@ -6292,7 +6292,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6314,7 +6314,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "CostOfRevenue"
   },
   {
@@ -6336,7 +6336,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6358,7 +6358,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss",
     "derivation_note": "2025-01-26 cumulative (81453000000) minus 2024-10-27 cumulative (57419000000)"
   },
@@ -6381,7 +6381,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6403,7 +6403,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6425,7 +6425,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6447,7 +6447,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss",
     "derivation_note": "2026-01-25 cumulative (130387000000) minus 2025-10-26 cumulative (86088000000)"
   },
@@ -6470,7 +6470,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6492,7 +6492,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "OperatingIncomeLoss"
   },
   {
@@ -6514,7 +6514,7 @@
     "form": "10-Q",
     "filed_date": "2024-11-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6536,7 +6536,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6558,7 +6558,7 @@
     "form": "10-Q",
     "filed_date": "2025-05-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6580,7 +6580,7 @@
     "form": "10-Q",
     "filed_date": "2025-08-27",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6602,7 +6602,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6624,7 +6624,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6646,7 +6646,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6668,7 +6668,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -6690,7 +6690,7 @@
     "form": "10-Q",
     "filed_date": "2024-11-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6712,7 +6712,7 @@
     "form": "10-K",
     "filed_date": "2026-02-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6734,7 +6734,7 @@
     "form": "10-Q",
     "filed_date": "2025-05-28",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6756,7 +6756,7 @@
     "form": "10-Q",
     "filed_date": "2025-08-27",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6778,7 +6778,7 @@
     "form": "10-Q",
     "filed_date": "2025-11-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6800,7 +6800,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6822,7 +6822,7 @@
     "form": "10-Q",
     "filed_date": "2026-05-20",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6844,7 +6844,7 @@
     "form": "10-Q",
     "filed_date": "2026-08-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": "AccountsReceivableNetCurrent"
   },
   {
@@ -6866,7 +6866,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "not_disclosed",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:14Z",
     "xbrl_concept": null,
     "derivation_note": "Not available as a standardized us-gaap XBRL concept comparable across periods. Requires a Phase-2 earnings-release source."
   },
@@ -6889,7 +6889,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6911,7 +6911,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6933,7 +6933,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -6955,7 +6955,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2025-08-28 cumulative (37378000000) minus 2025-05-29 cumulative (26063000000)"
   },
@@ -6978,7 +6978,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -7000,7 +7000,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -7022,7 +7022,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
   },
   {
@@ -7044,7 +7044,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "derivation_note": "2026-09-03 cumulative (133188000000) minus 2026-05-28 cumulative (78959000000)"
   },
@@ -7067,7 +7067,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7089,7 +7089,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7111,7 +7111,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7133,7 +7133,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2025-08-28 cumulative (14873000000) minus 2025-05-29 cumulative (9819000000)"
   },
@@ -7156,7 +7156,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7178,7 +7178,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7200,7 +7200,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit"
   },
   {
@@ -7222,7 +7222,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "GrossProfit",
     "derivation_note": "2026-09-03 cumulative (107504000000) minus 2026-05-28 cumulative (60457000000)"
   },
@@ -7245,7 +7245,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7267,7 +7267,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7289,7 +7289,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7311,7 +7311,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold",
     "derivation_note": "2025-08-28 cumulative (22505000000) minus 2025-05-29 cumulative (16244000000)"
   },
@@ -7334,7 +7334,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7356,7 +7356,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7378,7 +7378,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold"
   },
   {
@@ -7400,7 +7400,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "CostOfGoodsAndServicesSold",
     "derivation_note": "2026-09-03 cumulative (25684000000) minus 2026-05-28 cumulative (18502000000)"
   },
@@ -7423,7 +7423,7 @@
     "form": "10-Q",
     "filed_date": "2024-12-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7445,7 +7445,7 @@
     "form": "10-Q",
     "filed_date": "2025-03-21",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7467,7 +7467,7 @@
     "form": "10-Q",
     "filed_date": "2025-06-26",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7489,7 +7489,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7511,7 +7511,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7533,7 +7533,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7555,7 +7555,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7577,7 +7577,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "InventoryNet"
   },
   {
@@ -7599,7 +7599,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -7621,7 +7621,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-02-27 cumulative (7186000000) minus 2024-11-28 cumulative (3244000000)"
   },
@@ -7644,7 +7644,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-05-29 cumulative (11795000000) minus 2025-02-27 cumulative (7186000000)"
   },
@@ -7667,7 +7667,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2025-08-28 cumulative (17525000000) minus 2025-05-29 cumulative (11795000000)"
   },
@@ -7690,7 +7690,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities"
   },
   {
@@ -7712,7 +7712,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-02-26 cumulative (20314000000) minus 2025-11-27 cumulative (8411000000)"
   },
@@ -7735,7 +7735,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-05-28 cumulative (45702000000) minus 2026-02-26 cumulative (20314000000)"
   },
@@ -7758,7 +7758,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "NetCashProvidedByUsedInOperatingActivities",
     "derivation_note": "2026-09-03 cumulative (89675000000) minus 2026-05-28 cumulative (45702000000)"
   },
@@ -7781,7 +7781,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -7803,7 +7803,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-02-27 cumulative (7261000000) minus 2024-11-28 cumulative (3206000000)"
   },
@@ -7826,7 +7826,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-05-29 cumulative (10199000000) minus 2025-02-27 cumulative (7261000000)"
   },
@@ -7849,7 +7849,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2025-08-28 cumulative (15857000000) minus 2025-05-29 cumulative (10199000000)"
   },
@@ -7872,7 +7872,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment"
   },
   {
@@ -7894,7 +7894,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-02-26 cumulative (11776000000) minus 2025-11-27 cumulative (5389000000)"
   },
@@ -7917,7 +7917,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-05-28 cumulative (19602000000) minus 2026-02-26 cumulative (11776000000)"
   },
@@ -7940,7 +7940,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "PaymentsToAcquirePropertyPlantAndEquipment",
     "derivation_note": "2026-09-03 cumulative (30712000000) minus 2026-05-28 cumulative (19602000000)"
   },
@@ -7963,7 +7963,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -7985,7 +7985,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8007,7 +8007,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8029,7 +8029,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2025-08-28 cumulative (8352000000) minus 2025-05-29 cumulative (6203000000)"
   },
@@ -8052,7 +8052,7 @@
     "form": "10-Q",
     "filed_date": "2025-12-18",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8074,7 +8074,7 @@
     "form": "10-Q",
     "filed_date": "2026-03-19",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8096,7 +8096,7 @@
     "form": "10-Q",
     "filed_date": "2026-06-25",
     "reported_or_estimated": "reported",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization"
   },
   {
@@ -8118,7 +8118,7 @@
     "form": "10-K",
     "filed_date": "2026-10-09",
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": "DepreciationDepletionAndAmortization",
     "derivation_note": "2026-09-03 cumulative (9503000000) minus 2026-05-28 cumulative (6862000000)"
   },
@@ -8141,7 +8141,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "not_disclosed",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "Not available as a standardized us-gaap XBRL concept. Requires a Phase-2 earnings-release source."
   },
@@ -8164,7 +8164,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (3244000000) minus capex (3206000000)"
   },
@@ -8187,7 +8187,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8210,7 +8210,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8233,7 +8233,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (3942000000) minus capex (4055000000)"
   },
@@ -8256,7 +8256,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8279,7 +8279,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8302,7 +8302,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (4609000000) minus capex (2938000000)"
   },
@@ -8325,7 +8325,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8348,7 +8348,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8371,7 +8371,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (5730000000) minus capex (5658000000)"
   },
@@ -8394,7 +8394,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8417,7 +8417,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8440,7 +8440,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (8411000000) minus capex (5389000000)"
   },
@@ -8463,7 +8463,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8486,7 +8486,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8509,7 +8509,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (11903000000) minus capex (6387000000)"
   },
@@ -8532,7 +8532,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8555,7 +8555,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8578,7 +8578,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (25388000000) minus capex (7826000000)"
   },
@@ -8601,7 +8601,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8624,7 +8624,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   },
@@ -8647,7 +8647,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "OCF (43973000000) minus capex (11110000000)"
   },
@@ -8670,7 +8670,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "FCF / revenue * 100"
   },
@@ -8693,7 +8693,7 @@
     "form": null,
     "filed_date": null,
     "reported_or_estimated": "calculated",
-    "last_updated": "2026-11-29T23:33:13Z",
+    "last_updated": "2026-12-01T03:32:15Z",
     "xbrl_concept": null,
     "derivation_note": "capex / OCF * 100"
   }

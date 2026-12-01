@@ -1,11 +1,15 @@
 {
-  "last_updated": "2026-11-29T23:33:17.660972Z",
+  "last_updated": "2026-12-01T03:32:18.334399Z",
   "series": {
     "DGS10": {
       "label": "10yr Treasury Yield (%)",
-      "latest_value": "4.85",
-      "latest_date": "2026-11-25",
+      "latest_value": "4.94",
+      "latest_date": "2026-11-27",
       "history": [
+        {
+          "date": "2026-11-27",
+          "value": "4.94"
+        },
         {
           "date": "2026-11-25",
           "value": "4.85"
@@ -29,22 +33,18 @@
         {
           "date": "2026-11-18",
           "value": "5.07"
-        },
-        {
-          "date": "2026-11-17",
-          "value": "5.1"
-        },
-        {
-          "date": "2026-11-16",
-          "value": "5.12"
         }
       ]
     },
     "DGS2": {
       "label": "2yr Treasury Yield (%)",
-      "latest_value": "4.61",
-      "latest_date": "2026-11-25",
+      "latest_value": "4.69",
+      "latest_date": "2026-11-27",
       "history": [
+        {
+          "date": "2026-11-27",
+          "value": "4.69"
+        },
         {
           "date": "2026-11-25",
           "value": "4.61"
@@ -68,22 +68,18 @@
         {
           "date": "2026-11-18",
           "value": "4.8"
-        },
-        {
-          "date": "2026-11-17",
-          "value": "4.8"
-        },
-        {
-          "date": "2026-11-16",
-          "value": "4.83"
         }
       ]
     },
     "DFF": {
       "label": "Fed Funds Rate (%)",
       "latest_value": "3.88",
-      "latest_date": "2026-11-26",
+      "latest_date": "2026-11-27",
       "history": [
+        {
+          "date": "2026-11-27",
+          "value": "3.88"
+        },
         {
           "date": "2026-11-26",
           "value": "3.88"
@@ -111,18 +107,18 @@
         {
           "date": "2026-11-20",
           "value": "3.88"
-        },
-        {
-          "date": "2026-11-19",
-          "value": "3.88"
         }
       ]
     },
     "BAMLH0A0HYM2": {
       "label": "HY Credit Spread (bps)",
-      "latest_value": "3.77",
-      "latest_date": "2026-11-26",
+      "latest_value": "3.68",
+      "latest_date": "2026-11-27",
       "history": [
+        {
+          "date": "2026-11-27",
+          "value": "3.68"
+        },
         {
           "date": "2026-11-26",
           "value": "3.77"
@@ -150,18 +146,18 @@
         {
           "date": "2026-11-18",
           "value": "3.47"
-        },
-        {
-          "date": "2026-11-17",
-          "value": "3.43"
         }
       ]
     },
     "BAMLC0A0CM": {
       "label": "IG Credit Spread (bps)",
-      "latest_value": "0.99",
-      "latest_date": "2026-11-26",
+      "latest_value": "0.97",
+      "latest_date": "2026-11-27",
       "history": [
+        {
+          "date": "2026-11-27",
+          "value": "0.97"
+        },
         {
           "date": "2026-11-26",
           "value": "0.99"
@@ -189,10 +185,6 @@
         {
           "date": "2026-11-18",
           "value": "0.93"
-        },
-        {
-          "date": "2026-11-17",
-          "value": "0.92"
         }
       ]
     },
@@ -315,8 +307,8 @@
     },
     "YIELD_CURVE": {
       "label": "Yield Curve Spread 10yr-2yr (%)",
-      "latest_value": "0.24",
-      "latest_date": "2026-11-25",
+      "latest_value": "0.25",
+      "latest_date": "2026-11-27",
       "inverted": false
     }
   }
